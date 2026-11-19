@@ -1,9 +1,11 @@
 public class Evento
 {
     public string Nombre { get; set; }
+    public string Tipo { get; set; }
+    public decimal Duracion {get; set;}
     public decimal Precio { get; set; }
 
-    public Evento(string nombre, string tipo, decimal Duracion, decimal precio)
+    public Evento(string nombre, string tipo, decimal duracion, decimal precio)
     {
         Nombre = nombre;
         Tipo = tipo;

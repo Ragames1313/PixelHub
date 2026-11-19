@@ -1,7 +1,7 @@
 public class Cliente
 {
     public string Nombre { get; set; }
-    public decimal Precio { get; set; }
+    public string Usuario { get; set; }
 
     public Cliente(string nombre, string usuario)
     {
