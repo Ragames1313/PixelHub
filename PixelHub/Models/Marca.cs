@@ -1,15 +1,15 @@
+using System.ComponentModel.DataAnnotations;
+
 public class Marca
 {
-    public string Nombre { get; set; }
-    public decimal Precio { get; set; }
+    public int Id { get; set; }
 
-    public Marca(string nombre, decimal precio)
-    {
-        Nombre = nombre;
-    }
+    [Required]
+    [StringLength(80)]
+    public string Nombre { get; set; } = string.Empty;
 
-    public void Mostrar()
-    {
-        Console.WriteLine($"{Nombre}:");
-    }
+    [StringLength(80)]
+    public string? Pais { get; set; }
+
+    public List<Producto> Productos { get; set; } = new();
 }

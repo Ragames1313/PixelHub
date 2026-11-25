@@ -1,16 +1,21 @@
+using System.ComponentModel.DataAnnotations;
+
 public class Cliente
 {
-    public string Nombre { get; set; }
-    public string Usuario { get; set; }
+    public int Id { get; set; }
 
-    public Cliente(string nombre, string usuario)
-    {
-        Nombre = nombre;
-        Usuario = usuario;
-    }
+    [Required]
+    [StringLength(120)]
+    public string Nombre { get; set; } = string.Empty;
 
-    public void Mostrar()
-    {
-        Console.WriteLine($"{Nombre}: {Usuario}");
-    }
+    [Required]
+    [EmailAddress]
+    [StringLength(150)]
+    public string Email { get; set; } = string.Empty;
+
+    public DateTime FechaRegistro { get; set; } = DateTime.UtcNow;
+
+    public bool Activo { get; set; } = true;
+
+    public List<InscripcionEvento> InscripcionesEvento { get; set; } = new();
 }

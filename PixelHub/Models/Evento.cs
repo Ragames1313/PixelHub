@@ -1,20 +1,29 @@
+using System.ComponentModel.DataAnnotations;
+
 public class Evento
 {
-    public string Nombre { get; set; }
-    public string Tipo { get; set; }
-    public decimal Duracion {get; set;}
-    public decimal Precio { get; set; }
+    public int Id { get; set; }
 
-    public Evento(string nombre, string tipo, decimal duracion, decimal precio)
-    {
-        Nombre = nombre;
-        Tipo = tipo;
-        Duracion = duracion;
-        Precio = precio;
-    }
+    [Required]
+    [StringLength(120)]
+    public string Nombre { get; set; } = string.Empty;
 
-    public void Mostrar()
-    {
-        Console.WriteLine($"{Nombre}: {Tipo}: {Duracion}: {Precio:C}");
-    }
+    [StringLength(500)]
+    public string? Descripcion { get; set; }
+
+    public DateTime Fecha { get; set; }
+
+    [Required]
+    [StringLength(150)]
+    public string Ubicacion { get; set; } = string.Empty;
+
+    [Range(typeof(decimal), "0", "999999.99")]
+    public decimal PrecioInscripcion { get; set; }
+
+    [Range(1, 5000)]
+    public int Aforo { get; set; }
+
+    public bool Activo { get; set; } = true;
+
+    public List<InscripcionEvento> InscripcionesEvento { get; set; } = new();
 }

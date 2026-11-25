@@ -1,16 +1,20 @@
+using System.ComponentModel.DataAnnotations;
+
 public class InscripcionEvento
 {
-    public string Nombre { get; set; }
-    public decimal Precio { get; set; }
+    public int Id { get; set; }
 
-    public InscripcionEvento(string nombre, decimal precio)
-    {
-        Nombre = nombre;
-        Precio = precio;
-    }
+    public DateTime FechaInscripcion { get; set; } = DateTime.UtcNow;
 
-    public void Mostrar()
-    {
-        Console.WriteLine($"{Nombre}: {Precio:C}");
-    }
+    public bool Confirmada { get; set; } = false;
+
+    [Range(1, int.MaxValue)]
+    public int ClienteId { get; set; }
+
+    [Range(1, int.MaxValue)]
+    public int EventoId { get; set; }
+
+    public Cliente? Cliente { get; set; }
+
+    public Evento? Evento { get; set; }
 }
