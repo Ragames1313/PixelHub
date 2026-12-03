@@ -16,13 +16,62 @@ public class ProductosController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<Producto>>> GetProductos()
+    public async Task<ActionResult<IEnumerable<Producto>>> GetProductos(
+        [FromQuery] string? nombre,
+        [FromQuery] int? categoriaId,
+        [FromQuery] int? marcaId,
+        [FromQuery] bool? disponible,
+        [FromQuery] decimal? precioMin,
+        [FromQuery] decimal? precioMax,
+        [FromQuery] string? ordenarPor,
+        [FromQuery] string? orden = "asc")
     {
-        return await _context.Productos
+        var query = _context.Productos
             .AsNoTracking()
             .Include(p => p.Categoria)
             .Include(p => p.Marca)
-            .ToListAsync();
+            .AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(nombre))
+        {
+            var nombreNormalizado = nombre.Trim();
+            query = query.Where(p => p.Nombre.Contains(nombreNormalizado));
+        }
+
+        if (categoriaId.HasValue)
+        {
+            query = query.Where(p => p.CategoriaId == categoriaId.Value);
+        }
+
+        if (marcaId.HasValue)
+        {
+            query = query.Where(p => p.MarcaId == marcaId.Value);
+        }
+
+        if (disponible.HasValue)
+        {
+            query = query.Where(p => p.Disponible == disponible.Value);
+        }
+
+        if (precioMin.HasValue)
+        {
+            query = query.Where(p => p.Precio >= precioMin.Value);
+        }
+
+        if (precioMax.HasValue)
+        {
+            query = query.Where(p => p.Precio <= precioMax.Value);
+        }
+
+        var descendente = string.Equals(orden, "desc", StringComparison.OrdinalIgnoreCase);
+        query = (ordenarPor ?? string.Empty).Trim().ToLowerInvariant() switch
+        {
+            "precio" => descendente ? query.OrderByDescending(p => p.Precio) : query.OrderBy(p => p.Precio),
+            "fecha" => descendente ? query.OrderByDescending(p => p.FechaLanzamiento) : query.OrderBy(p => p.FechaLanzamiento),
+            _ => descendente ? query.OrderByDescending(p => p.Nombre) : query.OrderBy(p => p.Nombre)
+        };
+
+        return await query.ToListAsync();
     }
 
     [HttpGet("{id:int}")]

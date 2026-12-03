@@ -16,11 +16,61 @@ public class EventosController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<Evento>>> GetEventos()
+    public async Task<ActionResult<IEnumerable<Evento>>> GetEventos(
+        [FromQuery] string? nombre,
+        [FromQuery] bool? activo,
+        [FromQuery] DateTime? fechaDesde,
+        [FromQuery] DateTime? fechaHasta,
+        [FromQuery] decimal? precioMin,
+        [FromQuery] decimal? precioMax,
+        [FromQuery] string? ordenarPor,
+        [FromQuery] string? orden = "asc")
     {
-        return await _context.Eventos
+        var query = _context.Eventos
             .AsNoTracking()
-            .ToListAsync();
+            .AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(nombre))
+        {
+            var nombreNormalizado = nombre.Trim();
+            query = query.Where(e => e.Nombre.Contains(nombreNormalizado));
+        }
+
+        if (activo.HasValue)
+        {
+            query = query.Where(e => e.Activo == activo.Value);
+        }
+
+        if (fechaDesde.HasValue)
+        {
+            query = query.Where(e => e.Fecha >= fechaDesde.Value);
+        }
+
+        if (fechaHasta.HasValue)
+        {
+            query = query.Where(e => e.Fecha <= fechaHasta.Value);
+        }
+
+        if (precioMin.HasValue)
+        {
+            query = query.Where(e => e.PrecioInscripcion >= precioMin.Value);
+        }
+
+        if (precioMax.HasValue)
+        {
+            query = query.Where(e => e.PrecioInscripcion <= precioMax.Value);
+        }
+
+        var descendente = string.Equals(orden, "desc", StringComparison.OrdinalIgnoreCase);
+        query = (ordenarPor ?? string.Empty).Trim().ToLowerInvariant() switch
+        {
+            "fecha" => descendente ? query.OrderByDescending(e => e.Fecha) : query.OrderBy(e => e.Fecha),
+            "precio" => descendente ? query.OrderByDescending(e => e.PrecioInscripcion) : query.OrderBy(e => e.PrecioInscripcion),
+            "aforo" => descendente ? query.OrderByDescending(e => e.Aforo) : query.OrderBy(e => e.Aforo),
+            _ => descendente ? query.OrderByDescending(e => e.Nombre) : query.OrderBy(e => e.Nombre)
+        };
+
+        return await query.ToListAsync();
     }
 
     [HttpGet("{id:int}")]
