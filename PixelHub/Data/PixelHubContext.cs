@@ -54,5 +54,17 @@ public class PixelHubContext : DbContext
         modelBuilder.Entity<InscripcionEvento>()
             .HasIndex(i => new { i.ClienteId, i.EventoId })
             .IsUnique();
+
+        modelBuilder.Entity<Cliente>()
+            .HasIndex(c => c.Email)
+            .IsUnique();
+
+        modelBuilder.Entity<Categoria>()
+            .HasIndex(c => c.Nombre)
+            .IsUnique();
+
+        modelBuilder.Entity<Marca>()
+            .HasIndex(m => m.Nombre)
+            .IsUnique();
     }
 }
