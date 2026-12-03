@@ -23,9 +23,21 @@ public class PixelHubContext : DbContext
             .Property(p => p.Precio)
             .HasPrecision(10, 2);
 
+        modelBuilder.Entity<Producto>()
+            .ToTable(t => t.HasCheckConstraint("CK_Productos_Precio", "[Precio] > 0"));
+
+        modelBuilder.Entity<Producto>()
+            .ToTable(t => t.HasCheckConstraint("CK_Productos_Stock", "[Stock] >= 0"));
+
         modelBuilder.Entity<Evento>()
             .Property(e => e.PrecioInscripcion)
             .HasPrecision(10, 2);
+
+        modelBuilder.Entity<Evento>()
+            .ToTable(t => t.HasCheckConstraint("CK_Eventos_PrecioInscripcion", "[PrecioInscripcion] >= 0"));
+
+        modelBuilder.Entity<Evento>()
+            .ToTable(t => t.HasCheckConstraint("CK_Eventos_Aforo", "[Aforo] > 0"));
 
         modelBuilder.Entity<Producto>()
             .HasOne(p => p.Categoria)
@@ -66,5 +78,17 @@ public class PixelHubContext : DbContext
         modelBuilder.Entity<Marca>()
             .HasIndex(m => m.Nombre)
             .IsUnique();
+
+        modelBuilder.Entity<Producto>()
+            .HasIndex(p => p.Nombre);
+
+        modelBuilder.Entity<Producto>()
+            .HasIndex(p => p.Precio);
+
+        modelBuilder.Entity<Evento>()
+            .HasIndex(e => e.Fecha);
+
+        modelBuilder.Entity<Cliente>()
+            .HasIndex(c => c.FechaRegistro);
     }
 }

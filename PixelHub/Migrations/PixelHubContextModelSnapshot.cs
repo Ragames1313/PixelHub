@@ -44,7 +44,7 @@ namespace PixelHub.Migrations
                     b.HasIndex("Nombre")
                         .IsUnique();
 
-                    b.ToTable("Categorias");
+                    b.ToTable("Categorias", (string)null);
                 });
 
             modelBuilder.Entity("Cliente", b =>
@@ -76,7 +76,9 @@ namespace PixelHub.Migrations
                     b.HasIndex("Email")
                         .IsUnique();
 
-                    b.ToTable("Clientes");
+                    b.HasIndex("FechaRegistro");
+
+                    b.ToTable("Clientes", (string)null);
                 });
 
             modelBuilder.Entity("Evento", b =>
@@ -116,7 +118,14 @@ namespace PixelHub.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Eventos");
+                    b.HasIndex("Fecha");
+
+                    b.ToTable("Eventos", null, t =>
+                        {
+                            t.HasCheckConstraint("CK_Eventos_Aforo", "[Aforo] > 0");
+
+                            t.HasCheckConstraint("CK_Eventos_PrecioInscripcion", "[PrecioInscripcion] >= 0");
+                        });
                 });
 
             modelBuilder.Entity("InscripcionEvento", b =>
@@ -146,7 +155,7 @@ namespace PixelHub.Migrations
                     b.HasIndex("ClienteId", "EventoId")
                         .IsUnique();
 
-                    b.ToTable("InscripcionesEvento");
+                    b.ToTable("InscripcionesEvento", (string)null);
                 });
 
             modelBuilder.Entity("Marca", b =>
@@ -171,7 +180,7 @@ namespace PixelHub.Migrations
                     b.HasIndex("Nombre")
                         .IsUnique();
 
-                    b.ToTable("Marcas");
+                    b.ToTable("Marcas", (string)null);
                 });
 
             modelBuilder.Entity("Producto", b =>
@@ -216,7 +225,16 @@ namespace PixelHub.Migrations
 
                     b.HasIndex("MarcaId");
 
-                    b.ToTable("Productos");
+                    b.HasIndex("Nombre");
+
+                    b.HasIndex("Precio");
+
+                    b.ToTable("Productos", null, t =>
+                        {
+                            t.HasCheckConstraint("CK_Productos_Precio", "[Precio] > 0");
+
+                            t.HasCheckConstraint("CK_Productos_Stock", "[Stock] >= 0");
+                        });
                 });
 
             modelBuilder.Entity("InscripcionEvento", b =>
