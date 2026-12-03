@@ -1,0 +1,108 @@
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using PixelHub.Data;
+
+namespace PixelHub.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class CategoriasController : ControllerBase
+{
+    private readonly PixelHubContext _context;
+
+    public CategoriasController(PixelHubContext context)
+    {
+        _context = context;
+    }
+
+    [HttpGet]
+    public async Task<ActionResult<IEnumerable<Categoria>>> GetCategorias()
+    {
+        return await _context.Categorias
+            .AsNoTracking()
+            .ToListAsync();
+    }
+
+    [HttpGet("{id:int}")]
+    public async Task<ActionResult<Categoria>> GetCategoria(int id)
+    {
+        var categoria = await _context.Categorias
+            .AsNoTracking()
+            .FirstOrDefaultAsync(c => c.Id == id);
+
+        if (categoria is null)
+        {
+            return NotFound();
+        }
+
+        return categoria;
+    }
+
+    [HttpPost]
+    public async Task<ActionResult<Categoria>> PostCategoria(Categoria categoria)
+    {
+        _context.Categorias.Add(categoria);
+
+        try
+        {
+            await _context.SaveChangesAsync();
+        }
+        catch (DbUpdateException)
+        {
+            return Conflict("Ya existe una categoria con ese nombre.");
+        }
+
+        return CreatedAtAction(nameof(GetCategoria), new { id = categoria.Id }, categoria);
+    }
+
+    [HttpPut("{id:int}")]
+    public async Task<IActionResult> PutCategoria(int id, Categoria categoria)
+    {
+        if (id != categoria.Id)
+        {
+            return BadRequest("El id de la URL no coincide con el cuerpo.");
+        }
+
+        var exists = await _context.Categorias.AnyAsync(c => c.Id == id);
+        if (!exists)
+        {
+            return NotFound();
+        }
+
+        _context.Entry(categoria).State = EntityState.Modified;
+
+        try
+        {
+            await _context.SaveChangesAsync();
+        }
+        catch (DbUpdateException)
+        {
+            return Conflict("Ya existe una categoria con ese nombre.");
+        }
+
+        return NoContent();
+    }
+
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> DeleteCategoria(int id)
+    {
+        var categoria = await _context.Categorias.FindAsync(id);
+        if (categoria is null)
+        {
+            return NotFound();
+        }
+
+        _context.Categorias.Remove(categoria);
+
+        try
+        {
+            await _context.SaveChangesAsync();
+        }
+        catch (DbUpdateException)
+        {
+            return Conflict("No se puede borrar la categoria porque tiene productos asociados.");
+        }
+
+        return NoContent();
+    }
+}
