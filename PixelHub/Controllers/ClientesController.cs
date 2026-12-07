@@ -38,6 +38,25 @@ public class ClientesController : ControllerBase
         return cliente;
     }
 
+    [HttpGet("{id:int}/inscripciones")]
+public async Task<ActionResult<IEnumerable<InscripcionEvento>>> GetInscripcionesDeCliente(int id)
+{
+    var clienteExiste = await _context.Clientes.AnyAsync(c => c.Id == id);
+
+    if (!clienteExiste)
+    {
+        return NotFound();
+    }
+
+    var inscripciones = await _context.InscripcionesEvento
+        .AsNoTracking()
+        .Where(i => i.ClienteId == id)
+        .Include(i => i.Evento)
+        .ToListAsync();
+
+    return inscripciones;
+}
+
     [HttpPost]
     public async Task<ActionResult<Cliente>> PostCliente(Cliente cliente)
     {

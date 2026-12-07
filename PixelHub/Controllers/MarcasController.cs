@@ -38,6 +38,25 @@ public class MarcasController : ControllerBase
         return marca;
     }
 
+    [HttpGet("{id:int}/productos")]
+public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeMarca(int id)
+{
+    var marcaExiste = await _context.Marcas.AnyAsync(m => m.Id == id);
+
+    if (!marcaExiste)
+    {
+        return NotFound();
+    }
+
+    var productos = await _context.Productos
+        .AsNoTracking()
+        .Where(p => p.MarcaId == id)
+        .Include(p => p.Categoria)
+        .ToListAsync();
+
+    return productos;
+}
+
     [HttpPost]
     public async Task<ActionResult<Marca>> PostMarca(Marca marca)
     {

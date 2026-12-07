@@ -38,6 +38,25 @@ public class CategoriasController : ControllerBase
         return categoria;
     }
 
+    [HttpGet("{id:int}/productos")]
+public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeCategoria(int id)
+{
+    var categoriaExiste = await _context.Categorias.AnyAsync(c => c.Id == id);
+
+    if (!categoriaExiste)
+    {
+        return NotFound();
+    }
+
+    var productos = await _context.Productos
+        .AsNoTracking()
+        .Where(p => p.CategoriaId == id)
+        .Include(p => p.Marca)
+        .ToListAsync();
+
+    return productos;
+}
+
     [HttpPost]
     public async Task<ActionResult<Categoria>> PostCategoria(Categoria categoria)
     {

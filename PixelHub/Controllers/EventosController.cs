@@ -88,6 +88,25 @@ public class EventosController : ControllerBase
         return evento;
     }
 
+    [HttpGet("{id:int}/inscripciones")]
+public async Task<ActionResult<IEnumerable<InscripcionEvento>>> GetInscripcionesDeEvento(int id)
+{
+    var eventoExiste = await _context.Eventos.AnyAsync(e => e.Id == id);
+
+    if (!eventoExiste)
+    {
+        return NotFound();
+    }
+
+    var inscripciones = await _context.InscripcionesEvento
+        .AsNoTracking()
+        .Where(i => i.EventoId == id)
+        .Include(i => i.Cliente)
+        .ToListAsync();
+
+    return inscripciones;
+}
+
     [HttpPost]
     public async Task<ActionResult<Evento>> PostEvento(Evento evento)
     {
