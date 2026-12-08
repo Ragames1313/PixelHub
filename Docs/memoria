@@ -470,7 +470,7 @@ El volumen de SQL Server permite conservar la información de la base de datos a
 ### 7.1. Postman
 
 **Get:**
-![alt text](image.png)
+![Respuesta de categorías en Postman](image-7.png)
 
 **Get por ID:**
 ![alt text](image-1.png)
@@ -491,7 +491,10 @@ El volumen de SQL Server permite conservar la información de la base de datos a
 
 ### 7.2. Filtros y ordenaciones
 
+![Filtro de productos en Postman](image.png)
 
+
+### 7.3. Filtros y ordenaciones
 ---
 
 ## 8. Imagen publicada

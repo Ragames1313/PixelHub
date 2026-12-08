@@ -1,10 +1,10 @@
 {
   "info": {
-    "_postman_id": "837aa18b-704d-4307-90d0-d536800ed5b2",
+    "_postman_id": "cf04b23e-c49f-49a9-a012-867e06e063c8",
     "name": "PixelHub",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "48503972",
-    "_collection_link": "https://go.postman.co/collection/48503972-837aa18b-704d-4307-90d0-d536800ed5b2?source=collection_link"
+    "_collection_link": "https://go.postman.co/collection/48503972-cf04b23e-c49f-49a9-a012-867e06e063c8?source=collection_link"
   },
   "item": [
     {
@@ -43,7 +43,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -73,7 +73,7 @@
                               "variable": [
                                 {
                                   "key": "id",
-                                  "value": "1643"
+                                  "value": "8254"
                                 }
                               ]
                             }
@@ -88,7 +88,7 @@
                             }
                           ],
                           "cookie": [],
-                          "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                          "body": "[\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  },\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  }\n]"
                         }
                       ]
                     }
@@ -117,7 +117,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -146,7 +146,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -161,7 +161,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                      "body": "{\n  \"nombre\": \"Videojuegos\",\n  \"id\": 1,\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}"
                     }
                   ]
                 },
@@ -177,7 +177,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"Videojuegos\",\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -198,7 +198,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -216,7 +216,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                          "raw": "{\n  \"nombre\": \"Videojuegos\",\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -237,7 +237,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -269,7 +269,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -293,7 +293,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -362,7 +362,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 2885,\n    \"descripcion\": \"string\",\n    \"productos\": [\n      {\n        \"nombre\": \"string\",\n        \"id\": 9335,\n        \"descripcion\": \"string\",\n        \"precio\": 40086766.06163661,\n        \"stock\": 1278116297,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2005-11-28T12:29:03.351Z\",\n        \"categoriaId\": 1875981867,\n        \"marcaId\": 249999593,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 7396,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"nombre\": \"string\",\n        \"id\": 3156,\n        \"descripcion\": \"string\",\n        \"precio\": 8708971.17424351,\n        \"stock\": 915089812,\n        \"disponible\": false,\n        \"fechaLanzamiento\": \"2015-12-10T16:57:30.145Z\",\n        \"categoriaId\": 1252889217,\n        \"marcaId\": 1232182245,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 6684,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 6856,\n    \"descripcion\": \"stri\",\n    \"productos\": [\n      {\n        \"nombre\": \"string\",\n        \"id\": 1399,\n        \"descripcion\": \"string\",\n        \"precio\": 14845113.162675198,\n        \"stock\": 1155486527,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2023-01-27T01:42:34.512Z\",\n        \"categoriaId\": 567155012,\n        \"marcaId\": 1648583693,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 8343,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"nombre\": \"string\",\n        \"id\": 5222,\n        \"descripcion\": \"string\",\n        \"precio\": 92451899.97859171,\n        \"stock\": 1607324766,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2000-08-18T12:37:37.855Z\",\n        \"categoriaId\": 1958714067,\n        \"marcaId\": 1313011303,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 6845,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
+                  "body": "[\n  {\n    \"nombre\": \"Videojuegos\",\n    \"id\": 1,\n    \"descripcion\": \"Juegos para diferentes plataformas\"\n  },\n  {\n    \"nombre\": \"Videojuegos\",\n    \"id\": 1,\n    \"descripcion\": \"Juegos para diferentes plataformas\"\n  }\n]"
                 }
               ]
             },
@@ -382,7 +382,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                  "raw": "{\n  \"nombre\": \"Videojuegos\",\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -418,7 +418,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"Videojuegos\",\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -447,7 +447,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                  "body": "{\n  \"nombre\": \"Videojuegos\",\n  \"id\": 1,\n  \"descripcion\": \"Juegos para diferentes plataformas\"\n}"
                 }
               ]
             }
@@ -486,7 +486,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -516,7 +516,7 @@
                               "variable": [
                                 {
                                   "key": "id",
-                                  "value": "1643"
+                                  "value": "8254"
                                 }
                               ]
                             }
@@ -531,7 +531,7 @@
                             }
                           ],
                           "cookie": [],
-                          "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                          "body": "[\n  {\n    \"id\": 3792,\n    \"fechaInscripcion\": \"1968-06-13T14:21:43.975Z\",\n    \"confirmada\": true,\n    \"clienteId\": 182025855,\n    \"eventoId\": 1478537517,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1970,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2018-07-02T20:14:55.189Z\",\n      \"precioInscripcion\": 62393240.36429504,\n      \"aforo\": 4635,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 8275,\n    \"fechaInscripcion\": \"1948-09-30T04:43:14.632Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1682090325,\n    \"eventoId\": 853197711,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 3763,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1964-12-18T02:08:15.525Z\",\n      \"precioInscripcion\": 50071664.82098123,\n      \"aforo\": 3795,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
                         }
                       ]
                     }
@@ -560,7 +560,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -589,7 +589,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -604,7 +604,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                      "body": "{\n  \"email\": \"Sfr-61n@EBcMynaGLoclOXzZIJeu.xi\",\n  \"nombre\": \"string\",\n  \"id\": 8652,\n  \"fechaRegistro\": \"1947-04-10T13:27:04.427Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 6430,\n      \"fechaInscripcion\": \"1948-04-29T11:43:41.731Z\",\n      \"confirmada\": false,\n      \"clienteId\": 1550008106,\n      \"eventoId\": 61844882,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 1362,\n        \"descripcion\": \"string\",\n        \"fecha\": \"2001-01-22T08:55:17.032Z\",\n        \"precioInscripcion\": 51241630.77142273,\n        \"aforo\": 2559,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 1069,\n      \"fechaInscripcion\": \"1955-08-25T15:20:41.072Z\",\n      \"confirmada\": true,\n      \"clienteId\": 416639259,\n      \"eventoId\": 1285036623,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 2607,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1979-09-02T10:57:38.426Z\",\n        \"precioInscripcion\": 94289252.96809983,\n        \"aforo\": 3486,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
                     }
                   ]
                 },
@@ -620,7 +620,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "raw": "{\n  \"email\": \"u47kjvmva1M@tHUf.kluu\",\n  \"nombre\": \"string\",\n  \"fechaRegistro\": \"1955-03-08T00:47:41.373Z\",\n  \"activo\": true\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -641,7 +641,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -659,7 +659,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                          "raw": "{\n  \"email\": \"u47kjvmva1M@tHUf.kluu\",\n  \"nombre\": \"string\",\n  \"fechaRegistro\": \"1955-03-08T00:47:41.373Z\",\n  \"activo\": true\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -680,7 +680,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -712,7 +712,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -736,7 +736,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -805,7 +805,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"email\": \"lUX0MVCmZbtAjXM@KFylBTHwfpGpfHtFXe.suw\",\n    \"nombre\": \"string\",\n    \"id\": 409,\n    \"fechaRegistro\": \"2026-10-08T04:43:48.835Z\",\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 4716,\n        \"fechaInscripcion\": \"1966-03-16T04:55:09.144Z\",\n        \"confirmada\": true,\n        \"clienteId\": 981268176,\n        \"eventoId\": 1648416107,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 751,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1962-07-27T18:18:52.762Z\",\n          \"precioInscripcion\": 86843862.5862629,\n          \"aforo\": 2798,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 2545,\n        \"fechaInscripcion\": \"2009-09-29T23:27:04.770Z\",\n        \"confirmada\": false,\n        \"clienteId\": 1214736777,\n        \"eventoId\": 416982000,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 8368,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1954-11-20T12:26:36.662Z\",\n          \"precioInscripcion\": 299642.3138735626,\n          \"aforo\": 248,\n          \"activo\": false,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  },\n  {\n    \"email\": \"BLNndG2@DLkaemhZrw.jeze\",\n    \"nombre\": \"string\",\n    \"id\": 3837,\n    \"fechaRegistro\": \"1968-06-27T13:19:01.542Z\",\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 7731,\n        \"fechaInscripcion\": \"1950-04-03T23:23:23.233Z\",\n        \"confirmada\": true,\n        \"clienteId\": 2138596918,\n        \"eventoId\": 727936207,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"s\",\n          \"ubicacion\": \"string\",\n          \"id\": 8698,\n          \"descripcion\": \"string\",\n          \"fecha\": \"2000-09-25T13:27:22.494Z\",\n          \"precioInscripcion\": 67212237.32284054,\n          \"aforo\": 2151,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 2905,\n        \"fechaInscripcion\": \"1980-03-08T03:50:56.755Z\",\n        \"confirmada\": false,\n        \"clienteId\": 907843537,\n        \"eventoId\": 1060688508,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 5003,\n          \"descripcion\": \"string\",\n          \"fecha\": \"2024-07-21T17:39:16.788Z\",\n          \"precioInscripcion\": 77625861.15582854,\n          \"aforo\": 4353,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
+                  "body": "[\n  {\n    \"email\": \"O5FLGlWA@xcrqHgTCkKmm.imi\",\n    \"nombre\": \"string\",\n    \"id\": 5863,\n    \"fechaRegistro\": \"2023-03-15T14:21:18.712Z\",\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 6113,\n        \"fechaInscripcion\": \"1959-07-02T02:55:22.082Z\",\n        \"confirmada\": false,\n        \"clienteId\": 1771914602,\n        \"eventoId\": 339986992,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 9568,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1956-11-23T01:06:03.891Z\",\n          \"precioInscripcion\": 78478800.39569798,\n          \"aforo\": 830,\n          \"activo\": false,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 9668,\n        \"fechaInscripcion\": \"2009-04-25T21:03:08.708Z\",\n        \"confirmada\": false,\n        \"clienteId\": 1674146827,\n        \"eventoId\": 1192147006,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 1039,\n          \"descripcion\": \"string\",\n          \"fecha\": \"2007-04-15T03:56:12.785Z\",\n          \"precioInscripcion\": 75834819.48565672,\n          \"aforo\": 1254,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  },\n  {\n    \"email\": \"G6QtbsSdWoM@xsErLRWwtzJJFPZls.eom\",\n    \"nombre\": \"string\",\n    \"id\": 2700,\n    \"fechaRegistro\": \"2013-01-18T05:47:12.213Z\",\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 462,\n        \"fechaInscripcion\": \"2017-03-28T02:10:12.004Z\",\n        \"confirmada\": false,\n        \"clienteId\": 719367713,\n        \"eventoId\": 284585308,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 4784,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1960-06-27T15:03:02.478Z\",\n          \"precioInscripcion\": 32451251.338579457,\n          \"aforo\": 2288,\n          \"activo\": false,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 6984,\n        \"fechaInscripcion\": \"2015-05-25T22:58:55.104Z\",\n        \"confirmada\": true,\n        \"clienteId\": 1095589378,\n        \"eventoId\": 1440028771,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 5179,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1975-05-17T20:25:36.954Z\",\n          \"precioInscripcion\": 84805030.07015523,\n          \"aforo\": 3101,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
                 }
               ]
             },
@@ -825,7 +825,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                  "raw": "{\n  \"email\": \"u47kjvmva1M@tHUf.kluu\",\n  \"nombre\": \"string\",\n  \"fechaRegistro\": \"1955-03-08T00:47:41.373Z\",\n  \"activo\": true\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -861,7 +861,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "raw": "{\n  \"email\": \"u47kjvmva1M@tHUf.kluu\",\n  \"nombre\": \"string\",\n  \"fechaRegistro\": \"1955-03-08T00:47:41.373Z\",\n  \"activo\": true\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -890,7 +890,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                  "body": "{\n  \"email\": \"Sfr-61n@EBcMynaGLoclOXzZIJeu.xi\",\n  \"nombre\": \"string\",\n  \"id\": 8652,\n  \"fechaRegistro\": \"1947-04-10T13:27:04.427Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 6430,\n      \"fechaInscripcion\": \"1948-04-29T11:43:41.731Z\",\n      \"confirmada\": false,\n      \"clienteId\": 1550008106,\n      \"eventoId\": 61844882,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 1362,\n        \"descripcion\": \"string\",\n        \"fecha\": \"2001-01-22T08:55:17.032Z\",\n        \"precioInscripcion\": 51241630.77142273,\n        \"aforo\": 2559,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 1069,\n      \"fechaInscripcion\": \"1955-08-25T15:20:41.072Z\",\n      \"confirmada\": true,\n      \"clienteId\": 416639259,\n      \"eventoId\": 1285036623,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 2607,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1979-09-02T10:57:38.426Z\",\n        \"precioInscripcion\": 94289252.96809983,\n        \"aforo\": 3486,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
                 }
               ]
             }
@@ -1032,7 +1032,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1062,7 +1062,7 @@
                               "variable": [
                                 {
                                   "key": "id",
-                                  "value": "1643"
+                                  "value": "8254"
                                 }
                               ]
                             }
@@ -1077,7 +1077,7 @@
                             }
                           ],
                           "cookie": [],
-                          "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                          "body": "[\n  {\n    \"id\": 3792,\n    \"fechaInscripcion\": \"1968-06-13T14:21:43.975Z\",\n    \"confirmada\": true,\n    \"clienteId\": 182025855,\n    \"eventoId\": 1478537517,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1970,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2018-07-02T20:14:55.189Z\",\n      \"precioInscripcion\": 62393240.36429504,\n      \"aforo\": 4635,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 8275,\n    \"fechaInscripcion\": \"1948-09-30T04:43:14.632Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1682090325,\n    \"eventoId\": 853197711,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 3763,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1964-12-18T02:08:15.525Z\",\n      \"precioInscripcion\": 50071664.82098123,\n      \"aforo\": 3795,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
                         }
                       ]
                     }
@@ -1106,7 +1106,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1135,7 +1135,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1150,7 +1150,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
+                      "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 8302,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1956-07-13T19:45:50.854Z\",\n  \"precioInscripcion\": 39904146.54213421,\n  \"aforo\": 1184,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
                     }
                   ]
                 },
@@ -1166,7 +1166,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1187,7 +1187,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1205,7 +1205,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -1226,7 +1226,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1258,7 +1258,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1282,7 +1282,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1309,7 +1309,7 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=false&fechaDesde=1947-08-25T08:43:28.728Z&fechaHasta=1947-08-25T08:43:28.728Z&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                  "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=true&fechaDesde=1964-02-13T22:09:31.776Z&fechaHasta=1964-02-13T22:09:31.776Z&precioMin=2664.1963913983514&precioMax=2664.1963913983514&ordenarPor=string&orden=asc",
                   "host": [
                     "{{baseUrl}}"
                   ],
@@ -1324,23 +1324,23 @@
                     },
                     {
                       "key": "activo",
-                      "value": "false"
+                      "value": "true"
                     },
                     {
                       "key": "fechaDesde",
-                      "value": "1947-08-25T08:43:28.728Z"
+                      "value": "1964-02-13T22:09:31.776Z"
                     },
                     {
                       "key": "fechaHasta",
-                      "value": "1947-08-25T08:43:28.728Z"
+                      "value": "1964-02-13T22:09:31.776Z"
                     },
                     {
                       "key": "precioMin",
-                      "value": "6310.511567452898"
+                      "value": "2664.1963913983514"
                     },
                     {
                       "key": "precioMax",
-                      "value": "6310.511567452898"
+                      "value": "2664.1963913983514"
                     },
                     {
                       "key": "ordenarPor",
@@ -1365,7 +1365,7 @@
                       }
                     ],
                     "url": {
-                      "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=false&fechaDesde=1947-08-25T08:43:28.728Z&fechaHasta=1947-08-25T08:43:28.728Z&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                      "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=true&fechaDesde=1964-02-13T22:09:31.776Z&fechaHasta=1964-02-13T22:09:31.776Z&precioMin=2664.1963913983514&precioMax=2664.1963913983514&ordenarPor=string&orden=asc",
                       "host": [
                         "{{baseUrl}}"
                       ],
@@ -1380,23 +1380,23 @@
                         },
                         {
                           "key": "activo",
-                          "value": "false"
+                          "value": "true"
                         },
                         {
                           "key": "fechaDesde",
-                          "value": "1947-08-25T08:43:28.728Z"
+                          "value": "1964-02-13T22:09:31.776Z"
                         },
                         {
                           "key": "fechaHasta",
-                          "value": "1947-08-25T08:43:28.728Z"
+                          "value": "1964-02-13T22:09:31.776Z"
                         },
                         {
                           "key": "precioMin",
-                          "value": "6310.511567452898"
+                          "value": "2664.1963913983514"
                         },
                         {
                           "key": "precioMax",
-                          "value": "6310.511567452898"
+                          "value": "2664.1963913983514"
                         },
                         {
                           "key": "ordenarPor",
@@ -1419,7 +1419,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 9673,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1960-04-18T16:44:48.143Z\",\n    \"precioInscripcion\": 3241817.1709717796,\n    \"aforo\": 2039,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2824,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1963-11-25T21:32:28.333Z\",\n    \"precioInscripcion\": 42888259.26881728,\n    \"aforo\": 3420,\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n]"
+                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 4930,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1982-06-11T09:29:11.920Z\",\n    \"precioInscripcion\": 29469539.67574082,\n    \"aforo\": 4851,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2430,\n    \"descripcion\": \"string\",\n    \"fecha\": \"2008-01-06T11:30:31.084Z\",\n    \"precioInscripcion\": 33526163.13698143,\n    \"aforo\": 1068,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n]"
                 }
               ]
             },
@@ -1439,7 +1439,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                  "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -1475,7 +1475,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1504,7 +1504,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
+                  "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 8302,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1956-07-13T19:45:50.854Z\",\n  \"precioInscripcion\": 39904146.54213421,\n  \"aforo\": 1184,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
                 }
               ]
             }
@@ -1539,7 +1539,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1568,7 +1568,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1583,7 +1583,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
+                      "body": "{\n  \"id\": 1000,\n  \"fechaInscripcion\": \"1964-10-31T07:47:31.723Z\",\n  \"confirmada\": false,\n  \"clienteId\": 1764296309,\n  \"eventoId\": 1419547320,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 7986,\n    \"descripcion\": \"strin\",\n    \"fecha\": \"1976-11-10T08:16:13.832Z\",\n    \"precioInscripcion\": 17491034.92472991,\n    \"aforo\": 992,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
                     }
                   ]
                 },
@@ -1599,7 +1599,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                      "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1620,7 +1620,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1638,7 +1638,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                          "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -1659,7 +1659,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1691,7 +1691,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -1715,7 +1715,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1784,7 +1784,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                  "body": "[\n  {\n    \"id\": 3792,\n    \"fechaInscripcion\": \"1968-06-13T14:21:43.975Z\",\n    \"confirmada\": true,\n    \"clienteId\": 182025855,\n    \"eventoId\": 1478537517,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1970,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2018-07-02T20:14:55.189Z\",\n      \"precioInscripcion\": 62393240.36429504,\n      \"aforo\": 4635,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 8275,\n    \"fechaInscripcion\": \"1948-09-30T04:43:14.632Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1682090325,\n    \"eventoId\": 853197711,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 3763,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1964-12-18T02:08:15.525Z\",\n      \"precioInscripcion\": 50071664.82098123,\n      \"aforo\": 3795,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
                 }
               ]
             },
@@ -1804,7 +1804,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                  "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -1840,7 +1840,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                      "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1869,7 +1869,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
+                  "body": "{\n  \"id\": 1000,\n  \"fechaInscripcion\": \"1964-10-31T07:47:31.723Z\",\n  \"confirmada\": false,\n  \"clienteId\": 1764296309,\n  \"eventoId\": 1419547320,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 7986,\n    \"descripcion\": \"strin\",\n    \"fecha\": \"1976-11-10T08:16:13.832Z\",\n    \"precioInscripcion\": 17491034.92472991,\n    \"aforo\": 992,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
                 }
               ]
             }
@@ -1908,7 +1908,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -1938,7 +1938,7 @@
                               "variable": [
                                 {
                                   "key": "id",
-                                  "value": "1643"
+                                  "value": "8254"
                                 }
                               ]
                             }
@@ -1953,7 +1953,7 @@
                             }
                           ],
                           "cookie": [],
-                          "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                          "body": "[\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  },\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  }\n]"
                         }
                       ]
                     }
@@ -1982,7 +1982,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2011,7 +2011,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2026,7 +2026,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}"
+                      "body": "{\n  \"nombre\": \"Nintendo\",\n  \"id\": 1,\n  \"pais\": \"Japón\"\n}"
                     }
                   ]
                 },
@@ -2042,7 +2042,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"Nintendo\",\n  \"pais\": \"Japón\"\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -2063,7 +2063,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2081,7 +2081,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                          "raw": "{\n  \"nombre\": \"Nintendo\",\n  \"pais\": \"Japón\"\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -2102,7 +2102,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2134,7 +2134,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2158,7 +2158,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2227,7 +2227,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 1881,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 5932,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n]"
+                  "body": "[\n  {\n    \"nombre\": \"Nintendo\",\n    \"id\": 1,\n    \"pais\": \"Japón\"\n  },\n  {\n    \"nombre\": \"Nintendo\",\n    \"id\": 1,\n    \"pais\": \"Japón\"\n  }\n]"
                 }
               ]
             },
@@ -2247,7 +2247,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                  "raw": "{\n  \"nombre\": \"Nintendo\",\n  \"pais\": \"Japón\"\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -2283,7 +2283,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                      "raw": "{\n  \"nombre\": \"Nintendo\",\n  \"pais\": \"Japón\"\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -2312,7 +2312,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}"
+                  "body": "{\n  \"nombre\": \"Nintendo\",\n  \"id\": 1,\n  \"pais\": \"Japón\"\n}"
                 }
               ]
             }
@@ -2347,7 +2347,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2376,7 +2376,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2391,7 +2391,7 @@
                         }
                       ],
                       "cookie": [],
-                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}"
+                      "body": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"id\": 1,\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}"
                     }
                   ]
                 },
@@ -2407,7 +2407,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                      "raw": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -2428,7 +2428,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2446,7 +2446,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                          "raw": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -2467,7 +2467,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2499,7 +2499,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "1643"
+                          "value": "8254"
                         }
                       ]
                     }
@@ -2523,7 +2523,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "1643"
+                              "value": "8254"
                             }
                           ]
                         }
@@ -2550,7 +2550,7 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=1643&marcaId=1643&disponible=false&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                  "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=8254&marcaId=8254&disponible=true&precioMin=2664.1963913983514&precioMax=2664.1963913983514&ordenarPor=string&orden=asc",
                   "host": [
                     "{{baseUrl}}"
                   ],
@@ -2565,23 +2565,23 @@
                     },
                     {
                       "key": "categoriaId",
-                      "value": "1643"
+                      "value": "8254"
                     },
                     {
                       "key": "marcaId",
-                      "value": "1643"
+                      "value": "8254"
                     },
                     {
                       "key": "disponible",
-                      "value": "false"
+                      "value": "true"
                     },
                     {
                       "key": "precioMin",
-                      "value": "6310.511567452898"
+                      "value": "2664.1963913983514"
                     },
                     {
                       "key": "precioMax",
-                      "value": "6310.511567452898"
+                      "value": "2664.1963913983514"
                     },
                     {
                       "key": "ordenarPor",
@@ -2606,7 +2606,7 @@
                       }
                     ],
                     "url": {
-                      "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=1643&marcaId=1643&disponible=false&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                      "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=8254&marcaId=8254&disponible=true&precioMin=2664.1963913983514&precioMax=2664.1963913983514&ordenarPor=string&orden=asc",
                       "host": [
                         "{{baseUrl}}"
                       ],
@@ -2621,23 +2621,23 @@
                         },
                         {
                           "key": "categoriaId",
-                          "value": "1643"
+                          "value": "8254"
                         },
                         {
                           "key": "marcaId",
-                          "value": "1643"
+                          "value": "8254"
                         },
                         {
                           "key": "disponible",
-                          "value": "false"
+                          "value": "true"
                         },
                         {
                           "key": "precioMin",
-                          "value": "6310.511567452898"
+                          "value": "2664.1963913983514"
                         },
                         {
                           "key": "precioMax",
-                          "value": "6310.511567452898"
+                          "value": "2664.1963913983514"
                         },
                         {
                           "key": "ordenarPor",
@@ -2660,7 +2660,7 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                  "body": "[\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  },\n  {\n    \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n    \"id\": 1,\n    \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n    \"precio\": 59.99,\n    \"stock\": 15,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n    \"categoriaId\": 1,\n    \"marcaId\": 1\n  }\n]"
                 }
               ]
             },
@@ -2680,7 +2680,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                  "raw": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -2716,7 +2716,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                      "raw": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -2745,9 +2745,20 @@
                     }
                   ],
                   "cookie": [],
-                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}"
+                  "body": "{\n  \"nombre\": \"The Legend of Zelda: Tears of the Kingdom\",\n  \"id\": 1,\n  \"descripcion\": \"Aventura de mundo abierto para Nintendo Switch\",\n  \"precio\": 59.99,\n  \"stock\": 15,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2023-05-12T00:00:00\",\n  \"categoriaId\": 1,\n  \"marcaId\": 1\n}"
                 }
               ]
+            },
+            {
+              "name": "Productos - filtro y ordenación por precio",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": ""
+                }
+              },
+              "response": []
             }
           ]
         }

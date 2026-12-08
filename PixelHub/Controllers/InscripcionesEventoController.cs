@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using PixelHub.Contracts;
 using PixelHub.Data;
 
 namespace PixelHub.Controllers;
@@ -43,8 +44,16 @@ public class InscripcionesEventoController : ControllerBase
     }
 
     [HttpPost]
-    public async Task<ActionResult<InscripcionEvento>> PostInscripcionEvento(InscripcionEvento inscripcionEvento)
+    public async Task<ActionResult<InscripcionEvento>> PostInscripcionEvento(InscripcionEventoRequest request)
     {
+        var inscripcionEvento = new InscripcionEvento
+        {
+            FechaInscripcion = request.FechaInscripcion,
+            Confirmada = request.Confirmada,
+            ClienteId = request.ClienteId,
+            EventoId = request.EventoId
+        };
+
         _context.InscripcionesEvento.Add(inscripcionEvento);
 
         try
@@ -60,18 +69,22 @@ public class InscripcionesEventoController : ControllerBase
     }
 
     [HttpPut("{id:int}")]
-    public async Task<IActionResult> PutInscripcionEvento(int id, InscripcionEvento inscripcionEvento)
+    public async Task<IActionResult> PutInscripcionEvento(int id, InscripcionEventoRequest request)
     {
-        if (id != inscripcionEvento.Id)
-        {
-            return BadRequest("El id de la URL no coincide con el cuerpo.");
-        }
-
         var exists = await _context.InscripcionesEvento.AnyAsync(i => i.Id == id);
         if (!exists)
         {
             return NotFound();
         }
+
+        var inscripcionEvento = new InscripcionEvento
+        {
+            Id = id,
+            FechaInscripcion = request.FechaInscripcion,
+            Confirmada = request.Confirmada,
+            ClienteId = request.ClienteId,
+            EventoId = request.EventoId
+        };
 
         _context.Entry(inscripcionEvento).State = EntityState.Modified;
 

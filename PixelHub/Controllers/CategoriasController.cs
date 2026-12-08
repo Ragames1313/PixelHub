@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using PixelHub.Contracts;
 using PixelHub.Data;
 
 namespace PixelHub.Controllers;
@@ -58,8 +59,14 @@ public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeCategoria(i
 }
 
     [HttpPost]
-    public async Task<ActionResult<Categoria>> PostCategoria(Categoria categoria)
+    public async Task<ActionResult<Categoria>> PostCategoria(CategoriaRequest request)
     {
+        var categoria = new Categoria
+        {
+            Nombre = request.Nombre,
+            Descripcion = request.Descripcion
+        };
+
         _context.Categorias.Add(categoria);
 
         try
@@ -75,18 +82,20 @@ public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeCategoria(i
     }
 
     [HttpPut("{id:int}")]
-    public async Task<IActionResult> PutCategoria(int id, Categoria categoria)
+    public async Task<IActionResult> PutCategoria(int id, CategoriaRequest request)
     {
-        if (id != categoria.Id)
-        {
-            return BadRequest("El id de la URL no coincide con el cuerpo.");
-        }
-
         var exists = await _context.Categorias.AnyAsync(c => c.Id == id);
         if (!exists)
         {
             return NotFound();
         }
+
+        var categoria = new Categoria
+        {
+            Id = id,
+            Nombre = request.Nombre,
+            Descripcion = request.Descripcion
+        };
 
         _context.Entry(categoria).State = EntityState.Modified;
 
