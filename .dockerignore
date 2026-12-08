@@ -1,0 +1,10 @@
+.git
+.vs
+**/.vs
+**/bin
+**/obj
+**/TestResults
+**/.env
+**/node_modules
+*.user
+*.suo
