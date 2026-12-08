@@ -1,0 +1,634 @@
+# Memoria del proyecto PixelHub
+
+## 1. Nombre y propósito
+
+**PixelHub** es una API REST desarrollada para gestionar una tienda especializada en videojuegos y productos relacionados con el mundo del entretenimiento y los videojuegos.
+
+El proyecto permite administrar diferentes tipos de productos, como videojuegos, juegos de mesa, figuras y artículos de merchandising. Además, incorpora la gestión de clientes y eventos organizados por la tienda, como torneos o actividades para la comunidad, junto con sus correspondientes inscripciones.
+
+El objetivo principal es desarrollar una aplicación que permita gestionar toda esta información mediante una API REST, facilitando el acceso a los datos desde diferentes aplicaciones y dispositivos.
+
+La solución utiliza ASP.NET Core para desarrollar la API, Entity Framework Core para gestionar el acceso a los datos y SQL Server como sistema de gestión de bases de datos. Además, se utiliza Docker para contenerizar los distintos componentes de la aplicación y facilitar su despliegue.
+
+## 2. Funcionalidades
+
+PixelHub incorpora las siguientes funcionalidades:
+
+### 2.1. Gestión de productos
+
+Permite administrar los productos disponibles en la tienda mediante operaciones CRUD:
+
+- Consultar todos los productos.
+- Consultar un producto concreto mediante su identificador.
+- Registrar nuevos productos.
+- Modificar productos existentes.
+- Eliminar productos.
+
+Cada producto contiene información como su nombre, descripción, precio, stock disponible, disponibilidad, fecha de lanzamiento, categoría y marca.
+
+También se incorporan opciones de búsqueda, filtrado y ordenación para facilitar la consulta del catálogo.
+
+### 2.2. Gestión de categorías y marcas
+
+Permite organizar los productos mediante categorías y marcas.
+
+Las categorías permiten clasificar los artículos según su tipo, mientras que las marcas identifican la empresa o fabricante al que pertenece cada producto.
+
+Se pueden realizar las operaciones habituales de consulta, creación, modificación y eliminación de categorías y marcas.
+
+### 2.3. Gestión de clientes
+
+Permite registrar y administrar los clientes de la tienda.
+
+De cada cliente se almacena información como su nombre, correo electrónico, fecha de registro y estado de actividad.
+
+### 2.4. Gestión de eventos e inscripciones
+
+PixelHub también permite administrar eventos organizados por la tienda.
+
+Cada evento dispone de información como su nombre, descripción, fecha, ubicación, precio de inscripción, aforo y estado de actividad.
+
+Los clientes pueden estar relacionados con estos eventos mediante la entidad de inscripción, que almacena la fecha de inscripción y si esta ha sido confirmada.
+
+### 2.5. Consultas relacionadas
+
+La API permite consultar información relacionada entre las distintas entidades.
+
+Por ejemplo:
+
+- Obtener los productos pertenecientes a una categoría.
+- Obtener los productos de una marca.
+- Consultar las inscripciones de un cliente.
+- Consultar las inscripciones correspondientes a un evento.
+
+### 2.6. Filtros y ordenaciones
+
+Se incorporan parámetros en las peticiones GET para facilitar la búsqueda de información.
+
+En los productos se pueden realizar filtros por nombre, categoría, marca, disponibilidad y rango de precios. También se pueden ordenar por nombre, precio o fecha.
+
+En los eventos se pueden aplicar filtros por nombre, estado, fechas y rango de precios, además de ordenar por nombre, fecha, precio o aforo.
+
+### 2.7. Estadísticas
+
+La aplicación incluye dos endpoints específicos para consultar estadísticas relacionadas con los productos y los eventos:
+
+- `/api/estadisticas/productos`
+- `/api/estadisticas/eventos`
+
+Estos endpoints permiten obtener información resumida de los datos almacenados en la aplicación.
+
+### 2.8. Cliente web
+
+Como complemento a la API, se desarrolla un cliente web sencillo que permite consultar el catálogo de productos, visualizar los eventos y acceder a las estadísticas.
+
+El cliente utiliza HTML, CSS y JavaScript, y se comunica con la API mediante peticiones HTTP.
+
+No pretende ser una tienda online completa con pagos o carrito de compra, sino una interfaz que demuestra el funcionamiento de la API desde una aplicación externa.
+
+---
+
+## 3. Modelo de datos
+
+La base de datos de PixelHub está formada por **seis entidades principales**, relacionadas entre sí para representar la información de la tienda.
+
+### 3.1. Producto
+
+Representa los artículos que se venden en PixelHub.
+
+Sus principales atributos son:
+
+- `Id`: identificador único del producto.
+- `Nombre`: nombre del producto.
+- `Descripcion`: información descriptiva.
+- `Precio`: precio del artículo.
+- `Stock`: unidades disponibles.
+- `Disponible`: indica si el producto está disponible.
+- `FechaLanzamiento`: fecha de lanzamiento.
+- `CategoriaId`: identificador de su categoría.
+- `MarcaId`: identificador de su marca.
+
+Cada producto pertenece a una categoría y a una marca.
+
+### 3.2. Categoria
+
+Permite clasificar los productos de la tienda.
+
+Sus atributos principales son:
+
+- `Id`: identificador de la categoría.
+- `Nombre`: nombre de la categoría.
+- `Descripcion`: descripción de la categoría.
+
+Una categoría puede contener varios productos.
+
+### 3.3. Marca
+
+Representa las marcas o fabricantes asociados a los productos.
+
+Sus atributos principales son:
+
+- `Id`: identificador de la marca.
+- `Nombre`: nombre de la marca.
+- `Pais`: país de origen.
+
+Una marca puede estar asociada a varios productos.
+
+### 3.4. Cliente
+
+Representa a los clientes registrados en PixelHub.
+
+Sus atributos principales son:
+
+- `Id`: identificador del cliente.
+- `Nombre`: nombre del cliente.
+- `Email`: correo electrónico.
+- `FechaRegistro`: fecha de registro.
+- `Activo`: indica si el cliente está activo.
+
+Un cliente puede realizar varias inscripciones a eventos.
+
+### 3.5. Evento
+
+Representa las actividades y eventos organizados por la tienda.
+
+Sus atributos principales son:
+
+- `Id`: identificador del evento.
+- `Nombre`: nombre del evento.
+- `Descripcion`: descripción de la actividad.
+- `Fecha`: fecha del evento.
+- `Ubicacion`: lugar donde se celebra.
+- `PrecioInscripcion`: coste de inscripción.
+- `Aforo`: capacidad máxima de participantes.
+- `Activo`: indica si el evento está activo.
+
+Un evento puede tener varias inscripciones.
+
+### 3.6. InscripcionEvento
+
+Es la entidad intermedia que relaciona a los clientes con los eventos.
+
+Sus atributos principales son:
+
+- `Id`: identificador de la inscripción.
+- `FechaInscripcion`: fecha en la que se realiza.
+- `Confirmada`: indica si la inscripción está confirmada.
+- `ClienteId`: identificador del cliente.
+- `EventoId`: identificador del evento.
+
+Esta entidad permite representar la relación entre clientes y eventos.
+
+### 3.7. Relaciones entre entidades
+
+El modelo utiliza relaciones de uno a muchos (1:N) y una relación de muchos a muchos (N:M) resuelta mediante una entidad intermedia.
+
+Las relaciones principales son:
+
+- **Categoria - Producto (1:N):** una categoría puede tener varios productos, pero cada producto pertenece a una categoría.
+- **Marca - Producto (1:N):** una marca puede estar asociada a varios productos, pero cada producto pertenece a una marca.
+- **Cliente - InscripcionEvento (1:N):** un cliente puede realizar varias inscripciones.
+- **Evento - InscripcionEvento (1:N):** un evento puede tener varias inscripciones.
+
+La relación entre Cliente y Evento es de muchos a muchos (N:M), ya que un cliente puede inscribirse en varios eventos y un evento puede tener varios clientes inscritos.
+
+Esta relación se resuelve mediante la entidad `InscripcionEvento`, que actúa como tabla intermedia y almacena información adicional sobre cada inscripción.
+
+### 3.8. Validaciones
+
+Los modelos incorporan validaciones para evitar que se almacenen datos incorrectos.
+
+Entre ellas se contemplan:
+
+- Campos obligatorios.
+- Límites de longitud para textos.
+- Formatos válidos de correo electrónico.
+- Restricciones para valores numéricos, como precios y cantidades.
+- Validación de fechas.
+- Comprobación de las relaciones mediante claves foráneas.
+
+Estas validaciones ayudan a mantener la integridad de la información almacenada en la base de datos.
+
+---
+
+## 4. Tecnologías y arquitectura
+
+El proyecto utiliza distintas tecnologías que trabajan conjuntamente para proporcionar una aplicación organizada y preparada para su despliegue.
+
+### 4.1. ASP.NET Core Web API
+
+Se utiliza ASP.NET Core 8 para desarrollar la API REST.
+
+La API recibe peticiones HTTP y devuelve respuestas con información en formato JSON.
+
+Los controladores organizan las operaciones de cada recurso y permiten implementar los métodos habituales de una API REST:
+
+- GET: consultar información.
+- POST: crear nuevos registros.
+- PUT: modificar registros existentes.
+- DELETE: eliminar registros.
+
+La aplicación sigue una organización basada en controladores, modelos y acceso a datos.
+
+### 4.2. Entity Framework Core
+
+Entity Framework Core 8 se utiliza como herramienta ORM (Object-Relational Mapper).
+
+Permite trabajar con la base de datos mediante clases y objetos de C#, sin tener que escribir manualmente todas las consultas SQL.
+
+También permite configurar las relaciones entre entidades y gestionar los cambios de estructura de la base de datos mediante migraciones.
+
+### 4.3. SQL Server
+
+SQL Server es el sistema de gestión de bases de datos relacional utilizado por PixelHub.
+
+Almacena los productos, categorías, marcas, clientes, eventos e inscripciones.
+
+Se utiliza el proveedor de Entity Framework Core para SQL Server.
+
+### 4.4. Docker y Docker Compose
+
+Docker permite empaquetar la aplicación y sus dependencias en contenedores independientes.
+
+El proyecto utiliza Docker Compose para coordinar los diferentes servicios:
+
+- **API:** ejecuta la aplicación ASP.NET Core.
+- **Base de datos:** ejecuta SQL Server.
+- **Cliente web:** ejecuta la interfaz mediante Nginx.
+
+Los servicios se comunican mediante una red interna de Docker, permitiendo que la API acceda a SQL Server sin depender de la dirección localhost del equipo anfitrión.
+
+La configuración de los servicios se centraliza en el archivo `compose.yaml`.
+
+Además, se utiliza un archivo `.env` para configurar los puertos y las variables de entorno necesarias, evitando incluir credenciales directamente en los archivos del proyecto.
+
+### 4.5. Docker Hub
+
+Docker Hub se utiliza como registro para publicar y almacenar la imagen de la API.
+
+Esto permite descargar la imagen desde el registro y ejecutarla en otros equipos sin necesidad de compilar el código fuente en cada uno de ellos.
+
+### 4.6. Postman
+
+Postman se utiliza para realizar peticiones HTTP a la API y comprobar el comportamiento de sus endpoints.
+
+Se organiza una colección con las distintas rutas de PixelHub, incluyendo consultas, operaciones CRUD, filtros, ordenaciones y estadísticas.
+
+También se pueden incorporar pruebas automáticas para comprobar los códigos HTTP y el formato de las respuestas.
+
+### 4.7. HTML, CSS, JavaScript y Nginx
+
+Estas tecnologías se utilizan para desarrollar el cliente web.
+
+HTML define la estructura de las páginas, CSS se encarga de su presentación y JavaScript realiza las peticiones a la API y actualiza la información mostrada.
+
+Nginx sirve los archivos estáticos y actúa como intermediario para redirigir las peticiones del cliente hacia la API.
+
+### 4.8. Arquitectura general
+
+La aplicación se organiza en tres componentes principales:
+
+1. **Cliente web:** permite al usuario consultar e interactuar con la información.
+2. **API REST:** recibe las peticiones, procesa la lógica de la aplicación y accede a los datos.
+3. **Base de datos:** almacena de forma persistente la información de PixelHub.
+
+El cliente se comunica con la API mediante HTTP. La API utiliza Entity Framework Core para acceder a SQL Server.
+
+Esta separación facilita el mantenimiento de la aplicación y permite que distintos clientes puedan utilizar la misma API.
+
+---
+
+## 5. Ejecución local
+
+Para desarrollar y ejecutar PixelHub de forma local es necesario disponer de:
+
+- Windows con las herramientas de desarrollo necesarias.
+- .NET SDK 8.
+- Visual Studio o Visual Studio Code.
+- SQL Server LocalDB para utilizar la configuración de base de datos local.
+
+### 5.1. Restaurar las herramientas
+
+Desde la carpeta raíz del repositorio se ejecuta:
+
+```bash
+dotnet tool restore
+```
+
+Este comando restaura las herramientas de desarrollo definidas en la configuración local del proyecto, entre ellas la herramienta de Entity Framework Core.
+
+### 5.2. Restaurar los paquetes
+
+Se ejecuta:
+
+```bash
+dotnet restore PixelHub/PixelHub.csproj
+```
+
+Este comando descarga las dependencias NuGet necesarias para compilar la aplicación.
+
+### 5.3. Compilar el proyecto
+
+Para comprobar que el código compila correctamente:
+
+```bash
+dotnet build PixelHub/PixelHub.csproj
+```
+
+### 5.4. Ejecutar la API
+
+Para iniciar la API utilizando el perfil HTTP configurado en el proyecto:
+
+```bash
+dotnet run --project PixelHub/PixelHub.csproj --launch-profile http
+```
+
+El perfil HTTP utiliza el puerto local 5271.
+
+**Importante:** la ejecución local utiliza SQL Server LocalDB. Es necesario tenerlo instalado y disponible para que la API pueda conectar con la base de datos.
+
+### 5.5. Acceder a Swagger
+
+Una vez arrancada la aplicación, se puede acceder a Swagger desde el navegador:
+
+http://localhost:5271/swagger
+
+Swagger permite consultar los endpoints disponibles, conocer los parámetros que aceptan y realizar peticiones directamente desde el navegador.
+
+---
+
+## 6. Ejecución con Docker
+
+Docker permite ejecutar PixelHub mediante contenedores, evitando tener que instalar y configurar manualmente todos los componentes de la aplicación en el equipo anfitrión.
+
+Para ello se utilizan Docker Desktop y Docker Compose.
+
+### 6.1. Configuración de puertos
+
+El proyecto utiliza una configuración de puertos personalizada, siguiendo el requisito indicado en el enunciado.
+
+El puerto externo de la API corresponde a las cuatro últimas cifras del identificador de San Valero.
+
+El puerto externo de SQL Server utiliza esas mismas cifras en orden inverso.
+
+Los valores definitivos son:
+
+- **Puerto API:** 7289
+- **Puerto SQL Server:** 9827
+- **Puerto cliente web:** 8080
+
+Internamente, los contenedores se comunican mediante sus puertos de servicio dentro de la red de Docker.
+
+### 6.2. Variables de entorno
+
+El archivo `.env` contiene la configuración necesaria para ejecutar los servicios.
+
+Entre las variables utilizadas se encuentran:
+
+- `API_PORT`: puerto externo de la API.
+- `DB_PORT`: puerto externo de SQL Server.
+- `CLIENT_PORT`: puerto externo del cliente web.
+- `DOCKERHUB_USER`: nombre de usuario de Docker Hub.
+- `MSSQL_SA_PASSWORD`: contraseña del usuario administrador de SQL Server.
+
+El archivo `.env` no se debe publicar en GitHub porque contiene credenciales. En su lugar, se incluye `.env.example`, que sirve como plantilla de configuración sin secretos reales.
+
+### 6.3. Dockerfile de la API
+
+La API utiliza un Dockerfile con una construcción multi-stage (multietapa).
+
+La primera etapa utiliza la imagen del SDK de .NET 8 para restaurar dependencias, compilar y publicar la aplicación.
+
+La segunda etapa utiliza únicamente el runtime de ASP.NET Core 8, copiando los archivos publicados.
+
+De esta forma, la imagen final no necesita incluir todas las herramientas utilizadas durante la compilación, lo que permite mantenerla más ligera.
+
+La API escucha en el puerto interno 8080 del contenedor.
+
+### 6.4. Docker Compose
+
+El archivo `compose.yaml` define los servicios necesarios para ejecutar la aplicación.
+
+Los servicios principales son:
+
+- `db`: ejecuta SQL Server.
+- `api`: ejecuta la API PixelHub.
+- `client`: ejecuta el cliente web mediante Nginx.
+
+Compose configura los puertos, las variables de entorno, los volúmenes y la red de comunicación entre los servicios.
+
+También se configura una comprobación de salud (healthcheck) para SQL Server. De esta manera, Compose puede comprobar que la base de datos está preparada antes de iniciar la API.
+
+La API utiliza el nombre del servicio `db` para conectarse a SQL Server dentro de la red de Docker.
+
+### 6.5. Validación de la configuración
+
+Antes de iniciar los contenedores se puede comprobar que el archivo Compose está correctamente configurado mediante:
+
+```bash
+docker compose config
+```
+
+Este comando permite comprobar que la configuración es válida y que las variables necesarias están disponibles.
+
+### 6.6. Ejecución de los contenedores
+
+Una vez preparada la configuración, se utiliza:
+
+```bash
+docker compose up -d
+```
+
+El parámetro `-d` permite ejecutar los contenedores en segundo plano.
+
+Para consultar el estado de los servicios:
+
+```bash
+docker compose ps
+```
+
+Y para consultar los registros de ejecución:
+
+```bash
+docker compose logs api
+docker compose logs db
+docker compose logs client
+```
+
+Para detener los servicios sin eliminar los datos almacenados en el volumen:
+
+```bash
+docker compose down
+```
+
+El volumen de SQL Server permite conservar la información de la base de datos aunque se detengan los contenedores.
+
+---
+
+## 7. Pruebas/Evidencias
+
+### 7.1. Postman
+
+**Get:**
+![Respuesta GET de categorías en Postman](Evidencias/postman-get-categorias.png)
+
+**Get por ID:**
+![Consulta de un cliente por ID en Postman](Evidencias/postman-get-cliente-id.png)
+![Consulta de una inscripción de evento por ID en Postman](Evidencias/postman-get-inscripcion-evento-id.png)
+
+**Post:**
+![Creación de un evento mediante POST en Postman](Evidencias/postman-post-evento.png)
+
+**Put:**
+![Actualización de una inscripción de evento mediante PUT en Postman](Evidencias/postman-put-inscripcion-evento.png)
+
+**Delete:**
+![Conflicto al eliminar una marca asociada a productos en Postman](Evidencias/postman-delete-marca-conflicto.png)
+![Eliminación de un producto mediante DELETE en Postman](Evidencias/postman-delete-producto.png)
+
+
+### 7.2. Filtros y ordenaciones
+
+![Filtro y ordenación de productos por precio en Postman](Evidencias/postman-filtro-orden-precio.png)
+
+### 7.3. Swagger
+
+**Categorias:**
+![Endpoints de categorías en Swagger](Evidencias/swagger-categorias.png)
+
+**Clientes:**
+![Endpoints de clientes en Swagger](Evidencias/swagger-clientes.png)
+
+**Estadisticas:**
+![Endpoints de estadísticas en Swagger](Evidencias/swagger-estadisticas.png)
+
+**Eventos:**
+![Endpoints de eventos en Swagger](Evidencias/swagger-eventos.png)
+
+**InscripcionesEvento:**
+![Endpoints de inscripciones a eventos en Swagger](Evidencias/swagger-inscripciones-evento.png)
+
+**Marcas:**
+![Endpoints de marcas en Swagger](Evidencias/swagger-marcas.png)
+
+**Productos:**
+![Endpoints de productos en Swagger](Evidencias/swagger-productos.png)
+
+**Funcionamiento:**
+![Vista general de los endpoints en Swagger](Evidencias/swagger-vista-general.png)
+
+
+### 7.4. Consultas relacionadas
+
+**Get 3/productos:**
+![Productos asociados a la categoría 3 en Postman](Evidencias/postman-productos-categoria-3.png)
+
+**Get 1/productos:**
+![Producto asociado a la categoría 1 en Postman](Evidencias/postman-productos-categoria-1.png)
+
+
+### 7.5. Estadisticas
+
+**Productos:**
+![Estadísticas de productos consultadas en Postman](Evidencias/postman-estadisticas-productos.png)
+
+**Eventos:**
+![Estadísticas de eventos consultadas en Postman](Evidencias/postman-estadisticas-eventos.png)
+
+
+### 7.6. Docker Compose
+
+![Estado de los servicios con Docker Compose en la terminal](Evidencias/docker-compose-servicios-terminal.png)
+
+![Contenedores activos en Docker Desktop](Evidencias/docker-desktop-contenedores.png)
+
+
+### 7.7. Cliente web
+
+![Catálogo de productos y eventos en el cliente web](Evidencias/cliente-web-catalogo-eventos.png)
+
+![Eventos y pie de página del cliente web](Evidencias/cliente-web-eventos-pie.png)
+
+
+### 7.8. Docker Hub
+
+![Repositorio de la API de PixelHub en Docker Hub](Evidencias/dockerhub-repositorio-api.png)
+---
+
+## 8. Imagen publicada
+
+La imagen de la API se publica en Docker Hub para que pueda descargarse y ejecutarse desde otros equipos.
+
+Se utiliza un repositorio público con el nombre:
+
+`pixelhub-api`
+
+La imagen utiliza la etiqueta:
+
+`1.0`
+
+El nombre completo de la imagen sigue el formato:
+
+`ragames131313/pixelhub-api:1.0`
+
+**URL del repositorio publicado:**
+
+http://localhost:8080
+
+Una vez construida la imagen, se inicia sesión en Docker Hub:
+
+```bash
+docker login
+```
+
+A continuación, se publica mediante:
+
+```bash
+docker push ragames131313/pixelhub-api:1.0
+```
+
+Para descargar posteriormente la imagen publicada utilizando Docker Compose:
+
+```bash
+docker compose pull api
+```
+
+De esta forma se comprueba que la imagen está disponible en el registro y que puede recuperarse para ejecutar la API sin necesidad de compilarla de nuevo desde el código fuente.
+
+---
+
+## 9. Decisiones y uso de inteligencia artificial
+
+### 9.1. Decisiones técnicas
+
+Durante el desarrollo de PixelHub se han tomado diferentes decisiones para organizar la aplicación y facilitar su mantenimiento.
+
+Se ha elegido ASP.NET Core 8 para desarrollar la API REST, utilizando C# como lenguaje de programación.
+
+Para gestionar el acceso a los datos se ha utilizado Entity Framework Core, ya que permite trabajar con las entidades del proyecto mediante clases y simplifica la configuración de las relaciones y las migraciones.
+
+Como sistema de gestión de bases de datos se ha elegido SQL Server, utilizando su proveedor específico para Entity Framework Core.
+
+El modelo de datos se ha organizado en seis entidades relacionadas. La relación muchos a muchos entre clientes y eventos se ha resuelto mediante una entidad intermedia, `InscripcionEvento`, que también permite almacenar información propia de cada inscripción.
+
+Para el despliegue se ha optado por Docker y Docker Compose, separando la API, la base de datos y el cliente web en servicios independientes.
+
+Finalmente, se ha utilizado Docker Hub como registro para publicar la imagen de la API y Postman para facilitar las pruebas de los endpoints.
+
+### 9.2. Uso de inteligencia artificial
+
+Durante el desarrollo del proyecto se ha utilizado inteligencia artificial como herramienta de apoyo para organizar las tareas, comprender conceptos técnicos y resolver dudas relacionadas con las tecnologías empleadas.
+
+Se ha utilizado como ayuda para:
+
+- Analizar los requisitos del enunciado y organizar las funcionalidades necesarias.
+- Revisar la estructura del proyecto y la organización de sus archivos.
+- Comprender el funcionamiento de ASP.NET Core, Entity Framework Core y SQL Server.
+- Resolver dudas sobre relaciones entre entidades, controladores, rutas y peticiones HTTP.
+- Preparar la configuración de Docker, Docker Compose y Docker Hub.
+- Comprender los errores que han aparecido durante el desarrollo y buscar posibles soluciones.
+- Preparar la documentación técnica del proyecto.
+
+Las propuestas generadas mediante inteligencia artificial se han utilizado como orientación y apoyo. Las decisiones finales se han revisado teniendo en cuenta la estructura real del proyecto y los requisitos de la actividad.
+
+La inteligencia artificial se ha utilizado como una herramienta de asistencia, no como sustituto de la comprensión, revisión y comprobación del funcionamiento de la aplicación.

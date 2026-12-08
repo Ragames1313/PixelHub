@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelHub | Tienda y eventos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand-mark">P</div>
+        <div>
+            <h1>PixelHub</h1>
+            <p>Videojuegos, coleccionismo y comunidad</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-card">
+            <p class="eyebrow">CATÁLOGO PIXELHUB</p>
+            <h2>Descubre tu próximo juego favorito</h2>
+            <p>Consulta productos, disponibilidad y actividades organizadas por la tienda.</p>
+        </section>
+
+        <section class="stats-grid" aria-label="Estadísticas">
+            <article class="stat-card">
+                <span>Productos</span>
+                <strong id="stat-products">-</strong>
+                <small id="stat-stock">Cargando stock...</small>
+            </article>
+            <article class="stat-card">
+                <span>Eventos activos</span>
+                <strong id="stat-events">-</strong>
+                <small id="stat-enrollments">Cargando inscripciones...</small>
+            </article>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORA</p>
+                    <h2>Catálogo de productos</h2>
+                </div>
+                <button id="reload-products" class="button secondary" type="button">Actualizar</button>
+            </div>
+
+            <div class="filters">
+                <label>Buscar por nombre
+                    <input id="product-search" type="search" placeholder="Ej. Zelda, figura...">
+                </label>
+                <label>Categoría
+                    <select id="category-filter"><option value="">Todas</option></select>
+                </label>
+                <label>Marca
+                    <select id="brand-filter"><option value="">Todas</option></select>
+                </label>
+                <label>Ordenar por
+                    <select id="product-sort">
+                        <option value="nombre">Nombre</option>
+                        <option value="precio">Precio</option>
+                        <option value="fecha">Fecha de lanzamiento</option>
+                    </select>
+                </label>
+                <label>Orden
+                    <select id="product-order">
+                        <option value="asc">Ascendente</option>
+                        <option value="desc">Descendente</option>
+                    </select>
+                </label>
+            </div>
+            <p id="products-message" class="message" role="status"></p>
+            <div id="product-grid" class="card-grid"></div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COMUNIDAD</p>
+                    <h2>Próximos eventos</h2>
+                </div>
+                <button id="reload-events" class="button secondary" type="button">Actualizar</button>
+            </div>
+            <label class="event-search">Buscar evento
+                <input id="event-search" type="search" placeholder="Torneo, juegos de mesa...">
+            </label>
+            <p id="events-message" class="message" role="status"></p>
+            <div id="event-grid" class="card-grid"></div>
+        </section>
+    </main>
+
+    <footer>PixelHub · Proyecto académico DAW · Datos proporcionados por la API REST</footer>
+</body>
+</html>

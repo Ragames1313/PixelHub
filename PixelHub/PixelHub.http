@@ -1,0 +1,6 @@
+@PixelHub_HostAddress = http://localhost:5271
+
+GET {{PixelHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
