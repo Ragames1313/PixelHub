@@ -198,7 +198,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -237,7 +237,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
@@ -641,7 +641,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -680,7 +680,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
@@ -1166,7 +1166,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 5,\n  \"aforo\": 16,\n  \"activo\": false\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1187,7 +1187,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -1205,7 +1205,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 22026366.59424419,\n  \"aforo\": 2776,\n  \"activo\": false\n}",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"strin\",\n  \"descripcion\": \"string\",\n  \"fecha\": \"2017-07-22T17:38:37.805Z\",\n  \"precioInscripcion\": 5,\n  \"aforo\": 16,\n  \"activo\": false\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -1226,7 +1226,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
@@ -1599,7 +1599,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
+                      "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 1,\n  \"eventoId\": 2\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -1620,7 +1620,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -1638,7 +1638,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 2131283497,\n  \"eventoId\": 1073098700\n}",
+                          "raw": "{\n  \"fechaInscripcion\": \"1984-03-31T22:10:12.483Z\",\n  \"confirmada\": true,\n  \"clienteId\": 1,\n  \"eventoId\": 2\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -1659,7 +1659,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
@@ -2063,7 +2063,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -2102,7 +2102,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
@@ -2428,7 +2428,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "8254"
+                          "value": "1"
                         }
                       ]
                     }
@@ -2467,7 +2467,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "8254"
+                              "value": "1"
                             }
                           ]
                         }
