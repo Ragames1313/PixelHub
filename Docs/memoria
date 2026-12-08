@@ -470,91 +470,89 @@ El volumen de SQL Server permite conservar la información de la base de datos a
 ### 7.1. Postman
 
 **Get:**
-![alt text](image.png)
+![Respuesta GET de categorías en Postman](Evidencias/postman-get-categorias.png)
 
 **Get por ID:**
-![alt text](image-1.png)
+![Consulta de un cliente por ID en Postman](Evidencias/postman-get-cliente-id.png)
+![Consulta de una inscripción de evento por ID en Postman](Evidencias/postman-get-inscripcion-evento-id.png)
 
 **Post:**
-![alt text](image-2.png)
+![Creación de un evento mediante POST en Postman](Evidencias/postman-post-evento.png)
 
 **Put:**
-![alt text](image-3.png)
-
-![alt text](image-4.png)
+![Actualización de una inscripción de evento mediante PUT en Postman](Evidencias/postman-put-inscripcion-evento.png)
 
 **Delete:**
-![alt text](image-5.png)
-
-![alt text](image-6.png)
+![Conflicto al eliminar una marca asociada a productos en Postman](Evidencias/postman-delete-marca-conflicto.png)
+![Eliminación de un producto mediante DELETE en Postman](Evidencias/postman-delete-producto.png)
 
 
 ### 7.2. Filtros y ordenaciones
 
-![alt text](image-7.png)
+![Filtro y ordenación de productos por precio en Postman](Evidencias/postman-filtro-orden-precio.png)
 
 ### 7.3. Swagger
 
 **Categorias:**
-![alt text](image-8.png)
+![Endpoints de categorías en Swagger](Evidencias/swagger-categorias.png)
 
 **Clientes:**
-![alt text](image-9.png)
+![Endpoints de clientes en Swagger](Evidencias/swagger-clientes.png)
 
 **Estadisticas:**
-![alt text](image-10.png)
+![Endpoints de estadísticas en Swagger](Evidencias/swagger-estadisticas.png)
 
 **Eventos:**
-![alt text](image-11.png)
+![Endpoints de eventos en Swagger](Evidencias/swagger-eventos.png)
 
 **InscripcionesEvento:**
-![alt text](image-12.png)
+![Endpoints de inscripciones a eventos en Swagger](Evidencias/swagger-inscripciones-evento.png)
 
 **Marcas:**
-![alt text](image-13.png)
+![Endpoints de marcas en Swagger](Evidencias/swagger-marcas.png)
 
 **Productos:**
-![alt text](image-14.png)
+![Endpoints de productos en Swagger](Evidencias/swagger-productos.png)
 
 **Funcionamiento:**
-![alt text](image-15.png)
+![Vista general de los endpoints en Swagger](Evidencias/swagger-vista-general.png)
 
 
 ### 7.4. Consultas relacionadas
 
 **Get 3/productos:**
-![alt text](image-16.png)
+![Productos asociados a la categoría 3 en Postman](Evidencias/postman-productos-categoria-3.png)
 
 **Get 1/productos:**
-![alt text](image-17.png)
+![Producto asociado a la categoría 1 en Postman](Evidencias/postman-productos-categoria-1.png)
 
 
 ### 7.5. Estadisticas
 
 **Productos:**
-![alt text](image-18.png)
+![Estadísticas de productos consultadas en Postman](Evidencias/postman-estadisticas-productos.png)
 
 **Eventos:**
-![alt text](image-19.png)
+![Estadísticas de eventos consultadas en Postman](Evidencias/postman-estadisticas-eventos.png)
 
 
 ### 7.6. Docker Compose
 
-![alt text](image.png)
+![Estado de los servicios con Docker Compose en la terminal](Evidencias/docker-compose-servicios-terminal.png)
 
-![alt text](image-1.png)
+![Contenedores activos en Docker Desktop](Evidencias/docker-desktop-contenedores.png)
 
 
 ### 7.7. Cliente web
 
-![alt text](image-2.png)
+![Catálogo de productos y eventos en el cliente web](Evidencias/cliente-web-catalogo-eventos.png)
 
-![alt text](image-3.png)
+![Eventos y pie de página del cliente web](Evidencias/cliente-web-eventos-pie.png)
 
 
 ### 7.8. Docker Hub
 
-![alt text](image-4.png)
+![Repositorio de la API de PixelHub en Docker Hub](Evidencias/dockerhub-repositorio-api.png)
 ---
 
 ## 8. Imagen publicada
