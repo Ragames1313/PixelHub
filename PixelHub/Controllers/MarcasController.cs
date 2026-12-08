@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using PixelHub.Contracts;
 using PixelHub.Data;
 
 namespace PixelHub.Controllers;
@@ -58,8 +59,14 @@ public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeMarca(int i
 }
 
     [HttpPost]
-    public async Task<ActionResult<Marca>> PostMarca(Marca marca)
+    public async Task<ActionResult<Marca>> PostMarca(MarcaRequest request)
     {
+        var marca = new Marca
+        {
+            Nombre = request.Nombre,
+            Pais = request.Pais
+        };
+
         _context.Marcas.Add(marca);
 
         try
@@ -75,18 +82,20 @@ public async Task<ActionResult<IEnumerable<Producto>>> GetProductosDeMarca(int i
     }
 
     [HttpPut("{id:int}")]
-    public async Task<IActionResult> PutMarca(int id, Marca marca)
+    public async Task<IActionResult> PutMarca(int id, MarcaRequest request)
     {
-        if (id != marca.Id)
-        {
-            return BadRequest("El id de la URL no coincide con el cuerpo.");
-        }
-
         var exists = await _context.Marcas.AnyAsync(m => m.Id == id);
         if (!exists)
         {
             return NotFound();
         }
+
+        var marca = new Marca
+        {
+            Id = id,
+            Nombre = request.Nombre,
+            Pais = request.Pais
+        };
 
         _context.Entry(marca).State = EntityState.Modified;
 

@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using PixelHub.Contracts;
 using PixelHub.Data;
 
 namespace PixelHub.Controllers;
@@ -92,8 +93,20 @@ public class ProductosController : ControllerBase
     }
 
     [HttpPost]
-    public async Task<ActionResult<Producto>> PostProducto(Producto producto)
+    public async Task<ActionResult<Producto>> PostProducto(ProductoRequest request)
     {
+        var producto = new Producto
+        {
+            Nombre = request.Nombre,
+            Descripcion = request.Descripcion,
+            Precio = request.Precio,
+            Stock = request.Stock,
+            Disponible = request.Disponible,
+            FechaLanzamiento = request.FechaLanzamiento,
+            CategoriaId = request.CategoriaId,
+            MarcaId = request.MarcaId
+        };
+
         _context.Productos.Add(producto);
 
         try
@@ -109,18 +122,26 @@ public class ProductosController : ControllerBase
     }
 
     [HttpPut("{id:int}")]
-    public async Task<IActionResult> PutProducto(int id, Producto producto)
+    public async Task<IActionResult> PutProducto(int id, ProductoRequest request)
     {
-        if (id != producto.Id)
-        {
-            return BadRequest("El id de la URL no coincide con el cuerpo.");
-        }
-
         var exists = await _context.Productos.AnyAsync(p => p.Id == id);
         if (!exists)
         {
             return NotFound();
         }
+
+        var producto = new Producto
+        {
+            Id = id,
+            Nombre = request.Nombre,
+            Descripcion = request.Descripcion,
+            Precio = request.Precio,
+            Stock = request.Stock,
+            Disponible = request.Disponible,
+            FechaLanzamiento = request.FechaLanzamiento,
+            CategoriaId = request.CategoriaId,
+            MarcaId = request.MarcaId
+        };
 
         _context.Entry(producto).State = EntityState.Modified;
 
