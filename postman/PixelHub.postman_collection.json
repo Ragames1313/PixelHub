@@ -1,0 +1,2763 @@
+{
+  "info": {
+    "_postman_id": "837aa18b-704d-4307-90d0-d536800ed5b2",
+    "name": "PixelHub",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48503972",
+    "_collection_link": "https://go.postman.co/collection/48503972-837aa18b-704d-4307-90d0-d536800ed5b2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "Categorias",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "productos",
+                  "item": [
+                    {
+                      "name": "/api/Categorias/:id/productos",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Categorias/:id/productos",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Categorias",
+                            ":id",
+                            "productos"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "Success",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "text/plain"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/Categorias/:id/productos",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "Categorias",
+                                ":id",
+                                "productos"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1643"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "json",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Categorias/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Categorias/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Categorias",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Categorias/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Categorias",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Categorias/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Categorias/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Categorias",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Categorias/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Categorias",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Categorias/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Categorias/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Categorias",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Categorias/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Categorias",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/Categorias",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/Categorias",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Categorias"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Categorias",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Categorias"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 2885,\n    \"descripcion\": \"string\",\n    \"productos\": [\n      {\n        \"nombre\": \"string\",\n        \"id\": 9335,\n        \"descripcion\": \"string\",\n        \"precio\": 40086766.06163661,\n        \"stock\": 1278116297,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2005-11-28T12:29:03.351Z\",\n        \"categoriaId\": 1875981867,\n        \"marcaId\": 249999593,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 7396,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"nombre\": \"string\",\n        \"id\": 3156,\n        \"descripcion\": \"string\",\n        \"precio\": 8708971.17424351,\n        \"stock\": 915089812,\n        \"disponible\": false,\n        \"fechaLanzamiento\": \"2015-12-10T16:57:30.145Z\",\n        \"categoriaId\": 1252889217,\n        \"marcaId\": 1232182245,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 6684,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 6856,\n    \"descripcion\": \"stri\",\n    \"productos\": [\n      {\n        \"nombre\": \"string\",\n        \"id\": 1399,\n        \"descripcion\": \"string\",\n        \"precio\": 14845113.162675198,\n        \"stock\": 1155486527,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2023-01-27T01:42:34.512Z\",\n        \"categoriaId\": 567155012,\n        \"marcaId\": 1648583693,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 8343,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"nombre\": \"string\",\n        \"id\": 5222,\n        \"descripcion\": \"string\",\n        \"precio\": 92451899.97859171,\n        \"stock\": 1607324766,\n        \"disponible\": true,\n        \"fechaLanzamiento\": \"2000-08-18T12:37:37.855Z\",\n        \"categoriaId\": 1958714067,\n        \"marcaId\": 1313011303,\n        \"categoria\": {\n          \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n        },\n        \"marca\": {\n          \"nombre\": \"string\",\n          \"id\": 6845,\n          \"pais\": \"string\",\n          \"productos\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/Categorias",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/Categorias",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Categorias"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Categorias",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Categorias"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 9974,\n  \"descripcion\": \"string\",\n  \"productos\": [\n    {\n      \"nombre\": \"string\",\n      \"id\": 1725,\n      \"descripcion\": \"string\",\n      \"precio\": 45666967.66734947,\n      \"stock\": 1273959999,\n      \"disponible\": true,\n      \"fechaLanzamiento\": \"1955-09-23T03:20:26.893Z\",\n      \"categoriaId\": 1050153654,\n      \"marcaId\": 1400144244,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"stri\",\n        \"id\": 312,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"nombre\": \"string\",\n      \"id\": 1392,\n      \"descripcion\": \"string\",\n      \"precio\": 48615980.103963695,\n      \"stock\": 23701790,\n      \"disponible\": false,\n      \"fechaLanzamiento\": \"1980-08-31T05:51:25.273Z\",\n      \"categoriaId\": 1670790515,\n      \"marcaId\": 1152211053,\n      \"categoria\": {\n        \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n      },\n      \"marca\": {\n        \"nombre\": \"string\",\n        \"id\": 7564,\n        \"pais\": \"string\",\n        \"productos\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Clientes",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "inscripciones",
+                  "item": [
+                    {
+                      "name": "/api/Clientes/:id/inscripciones",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Clientes/:id/inscripciones",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Clientes",
+                            ":id",
+                            "inscripciones"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "Success",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "text/plain"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/Clientes/:id/inscripciones",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "Clientes",
+                                ":id",
+                                "inscripciones"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1643"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "json",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Clientes/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Clientes/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Clientes",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Clientes/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Clientes",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Clientes/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Clientes/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Clientes",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Clientes/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Clientes",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Clientes/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Clientes/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Clientes",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Clientes/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Clientes",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/Clientes",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/Clientes",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Clientes",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Clientes"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"email\": \"lUX0MVCmZbtAjXM@KFylBTHwfpGpfHtFXe.suw\",\n    \"nombre\": \"string\",\n    \"id\": 409,\n    \"fechaRegistro\": \"2026-10-08T04:43:48.835Z\",\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 4716,\n        \"fechaInscripcion\": \"1966-03-16T04:55:09.144Z\",\n        \"confirmada\": true,\n        \"clienteId\": 981268176,\n        \"eventoId\": 1648416107,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 751,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1962-07-27T18:18:52.762Z\",\n          \"precioInscripcion\": 86843862.5862629,\n          \"aforo\": 2798,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 2545,\n        \"fechaInscripcion\": \"2009-09-29T23:27:04.770Z\",\n        \"confirmada\": false,\n        \"clienteId\": 1214736777,\n        \"eventoId\": 416982000,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 8368,\n          \"descripcion\": \"string\",\n          \"fecha\": \"1954-11-20T12:26:36.662Z\",\n          \"precioInscripcion\": 299642.3138735626,\n          \"aforo\": 248,\n          \"activo\": false,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  },\n  {\n    \"email\": \"BLNndG2@DLkaemhZrw.jeze\",\n    \"nombre\": \"string\",\n    \"id\": 3837,\n    \"fechaRegistro\": \"1968-06-27T13:19:01.542Z\",\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"id\": 7731,\n        \"fechaInscripcion\": \"1950-04-03T23:23:23.233Z\",\n        \"confirmada\": true,\n        \"clienteId\": 2138596918,\n        \"eventoId\": 727936207,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"s\",\n          \"ubicacion\": \"string\",\n          \"id\": 8698,\n          \"descripcion\": \"string\",\n          \"fecha\": \"2000-09-25T13:27:22.494Z\",\n          \"precioInscripcion\": 67212237.32284054,\n          \"aforo\": 2151,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      },\n      {\n        \"id\": 2905,\n        \"fechaInscripcion\": \"1980-03-08T03:50:56.755Z\",\n        \"confirmada\": false,\n        \"clienteId\": 907843537,\n        \"eventoId\": 1060688508,\n        \"cliente\": {\n          \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n        },\n        \"evento\": {\n          \"nombre\": \"string\",\n          \"ubicacion\": \"string\",\n          \"id\": 5003,\n          \"descripcion\": \"string\",\n          \"fecha\": \"2024-07-21T17:39:16.788Z\",\n          \"precioInscripcion\": 77625861.15582854,\n          \"aforo\": 4353,\n          \"activo\": true,\n          \"inscripcionesEvento\": [\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            },\n            {\n              \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/Clientes",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/Clientes",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Clientes",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Clientes"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"email\": \"tUeAU723DN451ma@gkwjJIuzTtXDkJTAZrZgPV.rd\",\n  \"nombre\": \"string\",\n  \"id\": 2061,\n  \"fechaRegistro\": \"1993-05-14T03:49:11.482Z\",\n  \"activo\": true,\n  \"inscripcionesEvento\": [\n    {\n      \"id\": 2527,\n      \"fechaInscripcion\": \"2021-01-22T18:04:01.799Z\",\n      \"confirmada\": true,\n      \"clienteId\": 1547073886,\n      \"eventoId\": 562310506,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"string\",\n        \"ubicacion\": \"string\",\n        \"id\": 5928,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1966-01-31T08:32:04.083Z\",\n        \"precioInscripcion\": 56167979.59676192,\n        \"aforo\": 4007,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    },\n    {\n      \"id\": 9957,\n      \"fechaInscripcion\": \"1947-02-17T05:36:22.557Z\",\n      \"confirmada\": true,\n      \"clienteId\": 2014722832,\n      \"eventoId\": 1733794189,\n      \"cliente\": {\n        \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n      },\n      \"evento\": {\n        \"nombre\": \"stri\",\n        \"ubicacion\": \"string\",\n        \"id\": 8761,\n        \"descripcion\": \"string\",\n        \"fecha\": \"1955-06-05T05:57:11.446Z\",\n        \"precioInscripcion\": 30865299.489896063,\n        \"aforo\": 2290,\n        \"activo\": false,\n        \"inscripcionesEvento\": [\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          },\n          {\n            \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estadisticas",
+          "item": [
+            {
+              "name": "productos",
+              "item": [
+                {
+                  "name": "/api/Estadisticas/productos",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Estadisticas/productos",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Estadisticas",
+                        "productos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Estadisticas/productos",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Estadisticas",
+                            "productos"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "eventos",
+              "item": [
+                {
+                  "name": "/api/Estadisticas/eventos",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Estadisticas/eventos",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Estadisticas",
+                        "eventos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Estadisticas/eventos",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Estadisticas",
+                            "eventos"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Eventos",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "inscripciones",
+                  "item": [
+                    {
+                      "name": "/api/Eventos/:id/inscripciones",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Eventos/:id/inscripciones",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Eventos",
+                            ":id",
+                            "inscripciones"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "Success",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "text/plain"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/Eventos/:id/inscripciones",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "Eventos",
+                                ":id",
+                                "inscripciones"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1643"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "json",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Eventos/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Eventos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Eventos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Eventos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Eventos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Eventos/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Eventos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Eventos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Eventos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Eventos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Eventos/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Eventos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Eventos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Eventos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Eventos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/Eventos",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=false&fechaDesde=1947-08-25T08:43:28.728Z&fechaHasta=1947-08-25T08:43:28.728Z&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Eventos"
+                  ],
+                  "query": [
+                    {
+                      "key": "nombre",
+                      "value": "string"
+                    },
+                    {
+                      "key": "activo",
+                      "value": "false"
+                    },
+                    {
+                      "key": "fechaDesde",
+                      "value": "1947-08-25T08:43:28.728Z"
+                    },
+                    {
+                      "key": "fechaHasta",
+                      "value": "1947-08-25T08:43:28.728Z"
+                    },
+                    {
+                      "key": "precioMin",
+                      "value": "6310.511567452898"
+                    },
+                    {
+                      "key": "precioMax",
+                      "value": "6310.511567452898"
+                    },
+                    {
+                      "key": "ordenarPor",
+                      "value": "string"
+                    },
+                    {
+                      "key": "orden",
+                      "value": "asc"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Eventos?nombre=string&activo=false&fechaDesde=1947-08-25T08:43:28.728Z&fechaHasta=1947-08-25T08:43:28.728Z&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Eventos"
+                      ],
+                      "query": [
+                        {
+                          "key": "nombre",
+                          "value": "string"
+                        },
+                        {
+                          "key": "activo",
+                          "value": "false"
+                        },
+                        {
+                          "key": "fechaDesde",
+                          "value": "1947-08-25T08:43:28.728Z"
+                        },
+                        {
+                          "key": "fechaHasta",
+                          "value": "1947-08-25T08:43:28.728Z"
+                        },
+                        {
+                          "key": "precioMin",
+                          "value": "6310.511567452898"
+                        },
+                        {
+                          "key": "precioMax",
+                          "value": "6310.511567452898"
+                        },
+                        {
+                          "key": "ordenarPor",
+                          "value": "string"
+                        },
+                        {
+                          "key": "orden",
+                          "value": "asc"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 9673,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1960-04-18T16:44:48.143Z\",\n    \"precioInscripcion\": 3241817.1709717796,\n    \"aforo\": 2039,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2824,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1963-11-25T21:32:28.333Z\",\n    \"precioInscripcion\": 42888259.26881728,\n    \"aforo\": 3420,\n    \"activo\": false,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/Eventos",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/Eventos",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Eventos"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Eventos",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Eventos"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"nombre\": \"string\",\n  \"ubicacion\": \"string\",\n  \"id\": 2289,\n  \"descripcion\": \"string\",\n  \"fecha\": \"1964-08-17T21:52:31.387Z\",\n  \"precioInscripcion\": 98882827.76438548,\n  \"aforo\": 2911,\n  \"activo\": false,\n  \"inscripcionesEvento\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n    }\n  ]\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "InscripcionesEvento",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "/api/InscripcionesEvento/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "InscripcionesEvento",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "InscripcionesEvento",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/InscripcionesEvento/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "InscripcionesEvento",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "InscripcionesEvento",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/InscripcionesEvento/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "InscripcionesEvento",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/InscripcionesEvento/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "InscripcionesEvento",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/InscripcionesEvento",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/InscripcionesEvento",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "InscripcionesEvento"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/InscripcionesEvento",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "InscripcionesEvento"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"id\": 6815,\n    \"fechaInscripcion\": \"1980-10-16T00:03:39.679Z\",\n    \"confirmada\": true,\n    \"clienteId\": 388077550,\n    \"eventoId\": 187393707,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 1433,\n      \"descripcion\": \"string\",\n      \"fecha\": \"1947-11-10T14:46:22.294Z\",\n      \"precioInscripcion\": 89472460.255461,\n      \"aforo\": 1646,\n      \"activo\": false,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"id\": 5574,\n    \"fechaInscripcion\": \"1990-12-03T15:50:30.837Z\",\n    \"confirmada\": true,\n    \"clienteId\": 1671657009,\n    \"eventoId\": 476567788,\n    \"cliente\": {\n      \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n    },\n    \"evento\": {\n      \"nombre\": \"string\",\n      \"ubicacion\": \"string\",\n      \"id\": 5687,\n      \"descripcion\": \"string\",\n      \"fecha\": \"2004-09-03T08:12:48.307Z\",\n      \"precioInscripcion\": 44672438.6253828,\n      \"aforo\": 2826,\n      \"activo\": true,\n      \"inscripcionesEvento\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n        }\n      ]\n    }\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/InscripcionesEvento",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/InscripcionesEvento",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "InscripcionesEvento"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/InscripcionesEvento",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "InscripcionesEvento"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"id\": 2145,\n  \"fechaInscripcion\": \"2017-07-27T17:04:08.598Z\",\n  \"confirmada\": true,\n  \"clienteId\": 974432302,\n  \"eventoId\": 387533310,\n  \"cliente\": {\n    \"value\": \"<Circular reference to #/components/schemas/Cliente detected>\"\n  },\n  \"evento\": {\n    \"nombre\": \"string\",\n    \"ubicacion\": \"string\",\n    \"id\": 2158,\n    \"descripcion\": \"string\",\n    \"fecha\": \"1993-08-28T16:22:07.173Z\",\n    \"precioInscripcion\": 7031442.931125544,\n    \"aforo\": 1720,\n    \"activo\": true,\n    \"inscripcionesEvento\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/InscripcionEvento detected>\"\n      }\n    ]\n  }\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marcas",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "productos",
+                  "item": [
+                    {
+                      "name": "/api/Marcas/:id/productos",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Marcas/:id/productos",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Marcas",
+                            ":id",
+                            "productos"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "Success",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "text/plain"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/Marcas/:id/productos",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "Marcas",
+                                ":id",
+                                "productos"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1643"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "json",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Marcas/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Marcas/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Marcas",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Marcas/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Marcas",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Marcas/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Marcas/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Marcas",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Marcas/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Marcas",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Marcas/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Marcas/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Marcas",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Marcas/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Marcas",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/Marcas",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/Marcas",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Marcas"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Marcas",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Marcas"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 1881,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 5932,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/Marcas",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/Marcas",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Marcas"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Marcas",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Marcas"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 7675,\n  \"pais\": \"string\",\n  \"productos\": [\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    },\n    {\n      \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n    }\n  ]\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Productos",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "/api/Productos/:id",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Productos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Productos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "text/plain"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Productos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Productos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "json",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Productos/:id",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Productos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Productos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Productos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Productos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/Productos/:id",
+                  "request": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Productos/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Productos",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1643"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Success",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/Productos/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "Productos",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1643"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "/api/Productos",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=1643&marcaId=1643&disponible=false&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Productos"
+                  ],
+                  "query": [
+                    {
+                      "key": "nombre",
+                      "value": "string"
+                    },
+                    {
+                      "key": "categoriaId",
+                      "value": "1643"
+                    },
+                    {
+                      "key": "marcaId",
+                      "value": "1643"
+                    },
+                    {
+                      "key": "disponible",
+                      "value": "false"
+                    },
+                    {
+                      "key": "precioMin",
+                      "value": "6310.511567452898"
+                    },
+                    {
+                      "key": "precioMax",
+                      "value": "6310.511567452898"
+                    },
+                    {
+                      "key": "ordenarPor",
+                      "value": "string"
+                    },
+                    {
+                      "key": "orden",
+                      "value": "asc"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Productos?nombre=string&categoriaId=1643&marcaId=1643&disponible=false&precioMin=6310.511567452898&precioMax=6310.511567452898&ordenarPor=string&orden=asc",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Productos"
+                      ],
+                      "query": [
+                        {
+                          "key": "nombre",
+                          "value": "string"
+                        },
+                        {
+                          "key": "categoriaId",
+                          "value": "1643"
+                        },
+                        {
+                          "key": "marcaId",
+                          "value": "1643"
+                        },
+                        {
+                          "key": "disponible",
+                          "value": "false"
+                        },
+                        {
+                          "key": "precioMin",
+                          "value": "6310.511567452898"
+                        },
+                        {
+                          "key": "precioMax",
+                          "value": "6310.511567452898"
+                        },
+                        {
+                          "key": "ordenarPor",
+                          "value": "string"
+                        },
+                        {
+                          "key": "orden",
+                          "value": "asc"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"nombre\": \"string\",\n    \"id\": 9785,\n    \"descripcion\": \"string\",\n    \"precio\": 98451703.82852925,\n    \"stock\": 1667308629,\n    \"disponible\": false,\n    \"fechaLanzamiento\": \"1999-06-21T03:26:32.323Z\",\n    \"categoriaId\": 1848053944,\n    \"marcaId\": 1489323366,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 791,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  },\n  {\n    \"nombre\": \"string\",\n    \"id\": 9585,\n    \"descripcion\": \"string\",\n    \"precio\": 92204928.54346426,\n    \"stock\": 395518663,\n    \"disponible\": true,\n    \"fechaLanzamiento\": \"1953-08-12T09:30:35.478Z\",\n    \"categoriaId\": 118081808,\n    \"marcaId\": 404163753,\n    \"categoria\": {\n      \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n    },\n    \"marca\": {\n      \"nombre\": \"string\",\n      \"id\": 2674,\n      \"pais\": \"string\",\n      \"productos\": [\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        },\n        {\n          \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n        }\n      ]\n    }\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "/api/Productos",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "text/plain"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/Productos",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "Productos"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Success",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "text/plain"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/Productos",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "Productos"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"nombre\": \"string\",\n  \"id\": 3626,\n  \"descripcion\": \"string\",\n  \"precio\": 21786617.51071152,\n  \"stock\": 2099853952,\n  \"disponible\": true,\n  \"fechaLanzamiento\": \"2020-09-10T14:28:52.663Z\",\n  \"categoriaId\": 1268418982,\n  \"marcaId\": 2090326499,\n  \"categoria\": {\n    \"value\": \"<Circular reference to #/components/schemas/Categoria detected>\"\n  },\n  \"marca\": {\n    \"nombre\": \"string\",\n    \"id\": 2576,\n    \"pais\": \"string\",\n    \"productos\": [\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      },\n      {\n        \"value\": \"<Circular reference to #/components/schemas/Producto detected>\"\n      }\n    ]\n  }\n}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "/"
+    }
+  ]
+}
