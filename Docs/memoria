@@ -465,7 +465,7 @@ El volumen de SQL Server permite conservar la información de la base de datos a
 
 ---
 
-## 7. Pruebas
+## 7. Pruebas/Evidencias
 
 ### 7.1. Postman
 
@@ -491,7 +491,70 @@ El volumen de SQL Server permite conservar la información de la base de datos a
 
 ### 7.2. Filtros y ordenaciones
 
+![alt text](image-7.png)
 
+### 7.3. Swagger
+
+**Categorias:**
+![alt text](image-8.png)
+
+**Clientes:**
+![alt text](image-9.png)
+
+**Estadisticas:**
+![alt text](image-10.png)
+
+**Eventos:**
+![alt text](image-11.png)
+
+**InscripcionesEvento:**
+![alt text](image-12.png)
+
+**Marcas:**
+![alt text](image-13.png)
+
+**Productos:**
+![alt text](image-14.png)
+
+**Funcionamiento:**
+![alt text](image-15.png)
+
+
+### 7.4. Consultas relacionadas
+
+**Get 3/productos:**
+![alt text](image-16.png)
+
+**Get 1/productos:**
+![alt text](image-17.png)
+
+
+### 7.5. Estadisticas
+
+**Productos:**
+![alt text](image-18.png)
+
+**Eventos:**
+![alt text](image-19.png)
+
+
+### 7.6. Docker Compose
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+
+### 7.7. Cliente web
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+
+### 7.8. Docker Hub
+
+![alt text](image-4.png)
 ---
 
 ## 8. Imagen publicada
