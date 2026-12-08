@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using PixelHub.Contracts;
 using PixelHub.Data;
 
 namespace PixelHub.Controllers;
@@ -58,8 +59,16 @@ public async Task<ActionResult<IEnumerable<InscripcionEvento>>> GetInscripciones
 }
 
     [HttpPost]
-    public async Task<ActionResult<Cliente>> PostCliente(Cliente cliente)
+    public async Task<ActionResult<Cliente>> PostCliente(ClienteRequest request)
     {
+        var cliente = new Cliente
+        {
+            Nombre = request.Nombre,
+            Email = request.Email,
+            FechaRegistro = request.FechaRegistro,
+            Activo = request.Activo
+        };
+
         _context.Clientes.Add(cliente);
 
         try
@@ -75,18 +84,22 @@ public async Task<ActionResult<IEnumerable<InscripcionEvento>>> GetInscripciones
     }
 
     [HttpPut("{id:int}")]
-    public async Task<IActionResult> PutCliente(int id, Cliente cliente)
+    public async Task<IActionResult> PutCliente(int id, ClienteRequest request)
     {
-        if (id != cliente.Id)
-        {
-            return BadRequest("El id de la URL no coincide con el cuerpo.");
-        }
-
         var exists = await _context.Clientes.AnyAsync(c => c.Id == id);
         if (!exists)
         {
             return NotFound();
         }
+
+        var cliente = new Cliente
+        {
+            Id = id,
+            Nombre = request.Nombre,
+            Email = request.Email,
+            FechaRegistro = request.FechaRegistro,
+            Activo = request.Activo
+        };
 
         _context.Entry(cliente).State = EntityState.Modified;
 
